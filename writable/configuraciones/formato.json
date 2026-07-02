@@ -1,0 +1,80 @@
+[ {
+    "id": "1",
+    "id_banco": "11",
+    "id_cuenta": "1",
+    "tipo_archivo": "xlsx",
+    "cabecera_json": {
+            "nombre_cliente": {
+                "label": "Nombre Cliente",
+                "placeholder": "B9",
+                "tipo": "alfanumerico"
+            },
+            "cuenta": {
+                "label": "Cuenta",
+                "placeholder": "D10",
+                "tipo": "numerico"
+            },
+            "n_cartola": {
+                "label": "N° Cartola",
+                "placeholder": "D12",
+                "tipo": "numerico"
+            },
+            "saldo_inicial": {
+                "label": "Saldo Inicial",
+                "placeholder": "C23",
+                "tipo": "decimal"
+            },
+            "saldo_final": {
+                "label": "Saldo Final",
+                "placeholder": "G50",
+                "tipo": "decimal"
+            },
+            "fecha_desde": {
+                "label": "Desde",
+                "placeholder": "D12",
+                "tipo": "fecha"
+            },
+            "fecha_hasta": {
+                "label": "Hasta",
+                "placeholder": "D12",
+                "tipo": "fecha"
+            }
+    },
+    "movimiento_json": {
+        "fecha": {
+            "label": "Fecha",
+            "placeholder": "A",
+            "tipo": "fecha"
+        },
+        "documento": {
+            "label": "Documento",
+            "placeholder": "B",
+            "tipo": "alfanumerico"
+        },
+        "descripcion": {
+            "label": "Descripción",
+            "placeholder": "C",
+            "tipo": "texto"
+        },
+        "cargos": {
+            "label": "Cargos",
+            "placeholder": "D",
+            "tipo": "decimal"
+        },
+        "abonos": {
+            "label": "Abonos",
+            "placeholder": "E",
+            "tipo": "decimal"
+        },
+        "saldos_contables": {
+            "label": "Saldos contables",
+            "placeholder": "F",
+            "tipo": "decimal"
+        },
+        "desde": {
+            "label": "Desde",
+            "placeholder": "23",
+            "tipo": "entero"
+        }
+    }
+}]

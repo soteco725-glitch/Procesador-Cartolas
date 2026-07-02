@@ -1,0 +1,62 @@
+ERROR - 2026-06-17 13:32:54 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-17 13:32:54 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-17 13:32:55 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-17 13:32:55 --> LOGIN BD: master
+ERROR - 2026-06-17 13:32:55 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-17 13:32:55 --> LOGIN EXITOSO
+CRITICAL - 2026-06-17 14:56:26 --> ErrorException: Undefined variable $lista_extension
+[Method: GET, Route: Configurador_cartola/crear]
+in APPPATH\Views\Configurador_cartolas\crear.php on line 455.
+ 1 APPPATH\Views\Configurador_cartolas\crear.php(455): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $lista_extension', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\crear.php', 455)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\crear.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Configurador_cartolas/crear', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Configurador_cartolas/crear')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Configurador_cartola.php(40): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->crear()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-17 14:57:01 --> ErrorException: Undefined array key "banco"
+[Method: GET, Route: Configurador_cartola/crear]
+in APPPATH\Views\Configurador_cartolas\crear.php on line 461.
+ 1 APPPATH\Views\Configurador_cartolas\crear.php(461): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "banco"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\crear.php', 461)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\crear.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Configurador_cartolas/crear', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Configurador_cartolas/crear')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Configurador_cartola.php(40): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->crear()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-17 20:13:38 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-17 20:13:38 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-17 20:13:38 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-17 20:13:38 --> LOGIN BD: master
+ERROR - 2026-06-17 20:13:38 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-17 20:13:38 --> LOGIN EXITOSO

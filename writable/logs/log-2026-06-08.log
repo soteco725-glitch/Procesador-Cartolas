@@ -1,0 +1,1155 @@
+ERROR - 2026-06-08 13:23:22 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-08 13:23:22 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-08 13:23:22 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-08 13:23:22 --> LOGIN BD: master
+ERROR - 2026-06-08 13:23:22 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-08 13:23:22 --> LOGIN EXITOSO
+ERROR - 2026-06-08 13:23:44 --> Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(108): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 5 APPPATH\Controllers\Procesador_cartolas.php(418): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 13:23:44 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+[Method: GET, Route: Procesador_cartolas/listado_cartolas]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\ProcesadorCartolasModel.php(108): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 2 APPPATH\Controllers\Procesador_cartolas.php(418): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 13:23:44 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 3 APPPATH\Models\ProcesadorCartolasModel.php(108): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 4 APPPATH\Controllers\Procesador_cartolas.php(418): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 13:23:44 --> [Caused by] mysqli_sql_exception: Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(108): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 5 APPPATH\Controllers\Procesador_cartolas.php(418): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-08 13:33:10 --> Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(108): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 5 APPPATH\Controllers\Procesador_cartolas.php(418): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 13:33:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+[Method: GET, Route: Procesador_cartolas/listado_cartolas]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\ProcesadorCartolasModel.php(108): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 2 APPPATH\Controllers\Procesador_cartolas.php(418): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 13:33:10 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 3 APPPATH\Models\ProcesadorCartolasModel.php(108): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 4 APPPATH\Controllers\Procesador_cartolas.php(418): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 13:33:10 --> [Caused by] mysqli_sql_exception: Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(108): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 5 APPPATH\Controllers\Procesador_cartolas.php(418): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-08 13:33:11 --> Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(108): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 5 APPPATH\Controllers\Procesador_cartolas.php(418): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 13:33:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+[Method: GET, Route: Procesador_cartolas/listado_cartolas]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\ProcesadorCartolasModel.php(108): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 2 APPPATH\Controllers\Procesador_cartolas.php(418): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 13:33:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 3 APPPATH\Models\ProcesadorCartolasModel.php(108): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 4 APPPATH\Controllers\Procesador_cartolas.php(418): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 13:33:11 --> [Caused by] mysqli_sql_exception: Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(108): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_cabecera_temp_banco_bice')
+ 5 APPPATH\Controllers\Procesador_cartolas.php(418): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 13:34:39 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco_bice/16]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Procesador_cartolas.php(379): CodeIgniter\Model->__call('leer_cabecera_cartola_banco_bice', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco_bice('16')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 13:36:03 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco_bice/16]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Procesador_cartolas.php(379): CodeIgniter\Model->__call('leer_cabecera_cartola_banco_bice', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco_bice('16')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:29:49 --> ErrorException: Undefined variable $m
+[Method: GET, Route: Configurador_cartola/listado_configuracion_cartola]
+in APPPATH\Views\Configurador_cartolas\listado.php on line 288.
+ 1 APPPATH\Views\Configurador_cartolas\listado.php(288): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $m', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\listado.php', 288)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\listado.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Configurador_cartolas/listado', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Configurador_cartolas/listado')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Configurador_cartola.php(135): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->listado_configuracion_cartola()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:39:04 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Configurador_cartola.php(144): CodeIgniter\Model->__call('configuracion_cartola_cabecera', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:42:59 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Configurador_cartola.php(144): CodeIgniter\Model->__call('configuracion_cartola_cabecera', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:43:14 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Configurador_cartola.php(144): CodeIgniter\Model->__call('configuracion_cartola_cabecera', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-08 14:56:34 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 4 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 5 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:56:34 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?' at line 1
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 2 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:56:34 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 3 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 4 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:56:34 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 4 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 5 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-08 14:57:23 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 4 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 5 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:57:23 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?' at line 1
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 2 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:57:23 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 3 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 4 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:57:23 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 4 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 5 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-08 14:57:24 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 4 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 5 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:57:24 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?' at line 1
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 2 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:57:24 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 3 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 4 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:57:24 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 4 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+            SELECT * FROM configuracion_cartola_cabecera WHERE id = ?;          
+        ')
+ 5 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-08 14:59:31 --> Query was empty
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+')
+ 4 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+')
+ 5 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:59:31 --> CodeIgniter\Database\Exceptions\DatabaseException: Query was empty
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+')
+ 2 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:59:31 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Query was empty
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+')
+ 3 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+')
+ 4 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 14:59:31 --> [Caused by] mysqli_sql_exception: Query was empty
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+')
+ 4 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+')
+ 5 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-08 15:00:22 --> Query was empty
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+')
+ 4 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+')
+ 5 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:00:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Query was empty
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+')
+ 2 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:00:22 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Query was empty
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+')
+ 3 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+')
+ 4 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:00:22 --> [Caused by] mysqli_sql_exception: Query was empty
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+')
+ 4 APPPATH\Models\ConfiguradorCartolaModel.php(45): CodeIgniter\Database\BaseConnection->query('
+')
+ 5 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:13:04 --> ErrorException: Undefined variable $c
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in APPPATH\Views\Configurador_cartolas\detalle.php on line 378.
+ 1 APPPATH\Views\Configurador_cartolas\detalle.php(378): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $c', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\detalle.php', 378)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\detalle.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Configurador_cartolas/detalle', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Configurador_cartolas/detalle')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Configurador_cartola.php(148): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:13:17 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in APPPATH\Views\Configurador_cartolas\detalle.php on line 380.
+ 1 SYSTEMPATH\View\View.php(240): include()
+ 2 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Configurador_cartolas/detalle', null, true)
+ 4 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Configurador_cartolas/detalle')
+ 5 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 6 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 7 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 8 APPPATH\Controllers\Configurador_cartola.php(148): view('dashboard', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:13:38 --> ErrorException: Undefined array key "nombre_cliente"
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in APPPATH\Views\Configurador_cartolas\detalle.php on line 380.
+ 1 APPPATH\Views\Configurador_cartolas\detalle.php(380): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nombre_cliente"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\detalle.php', 380)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\detalle.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Configurador_cartolas/detalle', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Configurador_cartolas/detalle')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Configurador_cartola.php(148): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:13:51 --> ErrorException: Undefined array key 0
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in APPPATH\Views\Configurador_cartolas\detalle.php on line 380.
+ 1 APPPATH\Views\Configurador_cartolas\detalle.php(380): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 0', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\detalle.php', 380)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\detalle.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Configurador_cartolas/detalle', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Configurador_cartolas/detalle')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Configurador_cartola.php(148): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:14:09 --> ErrorException: Undefined array key 0
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in APPPATH\Views\Configurador_cartolas\detalle.php on line 380.
+ 1 APPPATH\Views\Configurador_cartolas\detalle.php(380): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 0', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\detalle.php', 380)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\detalle.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Configurador_cartolas/detalle', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Configurador_cartolas/detalle')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Configurador_cartola.php(148): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:14:48 --> ErrorException: Attempt to read property "nombre" on array
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in APPPATH\Views\Configurador_cartolas\detalle.php on line 380.
+ 1 APPPATH\Views\Configurador_cartolas\detalle.php(380): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "nombre" on array', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\detalle.php', 380)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\detalle.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Configurador_cartolas/detalle', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Configurador_cartolas/detalle')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Configurador_cartola.php(148): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:14:57 --> ErrorException: Attempt to read property "nombre_cliente" on array
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in APPPATH\Views\Configurador_cartolas\detalle.php on line 380.
+ 1 APPPATH\Views\Configurador_cartolas\detalle.php(380): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "nombre_cliente" on array', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\detalle.php', 380)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Configurador_cartolas\\detalle.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Configurador_cartolas/detalle', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Configurador_cartolas/detalle')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Configurador_cartola.php(148): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-08 15:39:29 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE ccc.id = '1'' at line 4
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT ccc.*, b.banco, cb.numero_cuenta FROM `configuracion_cartola_cabecera` as ccc
+            LEFT JOIN bancos as b ON ccc.id_banco = b.id
+            LEFT JOIN cuentas_bancarias as cb ON ccc.id_ncuenta = cb.id;
+            WHERE ccc.id = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT ccc.*, b.banco, cb.numero_cuenta FROM `configuracion_cartola_cabecera` as ccc
+            LEFT JOIN bancos as b ON ccc.id_banco = b.id
+            LEFT JOIN cuentas_bancarias as cb ON ccc.id_ncuenta = cb.id;
+            WHERE ccc.id = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT ccc.*, b.banco, cb.numero_cuenta FROM `configuracion_cartola_cabecera` as ccc
+            LEFT JOIN bancos as b ON ccc.id_banco = b.id
+            LEFT JOIN cuentas_bancarias as cb ON ccc.id_ncuenta = cb.id;
+            WHERE ccc.id = \'1\'')
+ 4 APPPATH\Models\ConfiguradorCartolaModel.php(46): CodeIgniter\Database\BaseConnection->query('SELECT ccc.*, b.banco, cb.numero_cuenta FROM `configuracion_cartola_cabecera` as ccc
+            LEFT JOIN bancos as b ON ccc.id_banco = b.id
+            LEFT JOIN cuentas_bancarias as cb ON ccc.id_ncuenta = cb.id;
+            WHERE ccc.id = ?', [...])
+ 5 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:39:29 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE ccc.id = '1'' at line 4
+[Method: GET, Route: Configurador_cartola/detalle_configuracion_cartolas/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\ConfiguradorCartolaModel.php(46): CodeIgniter\Database\BaseConnection->query('SELECT ccc.*, b.banco, cb.numero_cuenta FROM `configuracion_cartola_cabecera` as ccc
+            LEFT JOIN bancos as b ON ccc.id_banco = b.id
+            LEFT JOIN cuentas_bancarias as cb ON ccc.id_ncuenta = cb.id;
+            WHERE ccc.id = ?', [...])
+ 2 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:39:29 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE ccc.id = '1'' at line 4
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT ccc.*, b.banco, cb.numero_cuenta FROM `configuracion_cartola_cabecera` as ccc
+            LEFT JOIN bancos as b ON ccc.id_banco = b.id
+            LEFT JOIN cuentas_bancarias as cb ON ccc.id_ncuenta = cb.id;
+            WHERE ccc.id = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT ccc.*, b.banco, cb.numero_cuenta FROM `configuracion_cartola_cabecera` as ccc
+            LEFT JOIN bancos as b ON ccc.id_banco = b.id
+            LEFT JOIN cuentas_bancarias as cb ON ccc.id_ncuenta = cb.id;
+            WHERE ccc.id = \'1\'')
+ 3 APPPATH\Models\ConfiguradorCartolaModel.php(46): CodeIgniter\Database\BaseConnection->query('SELECT ccc.*, b.banco, cb.numero_cuenta FROM `configuracion_cartola_cabecera` as ccc
+            LEFT JOIN bancos as b ON ccc.id_banco = b.id
+            LEFT JOIN cuentas_bancarias as cb ON ccc.id_ncuenta = cb.id;
+            WHERE ccc.id = ?', [...])
+ 4 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 15:39:29 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE ccc.id = '1'' at line 4
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT ccc.*, b.banco, cb.numero_cuenta FROM `configuracion_cartola_cabecera` as ccc
+            LEFT JOIN bancos as b ON ccc.id_banco = b.id
+            LEFT JOIN cuentas_bancarias as cb ON ccc.id_ncuenta = cb.id;
+            WHERE ccc.id = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT ccc.*, b.banco, cb.numero_cuenta FROM `configuracion_cartola_cabecera` as ccc
+            LEFT JOIN bancos as b ON ccc.id_banco = b.id
+            LEFT JOIN cuentas_bancarias as cb ON ccc.id_ncuenta = cb.id;
+            WHERE ccc.id = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT ccc.*, b.banco, cb.numero_cuenta FROM `configuracion_cartola_cabecera` as ccc
+            LEFT JOIN bancos as b ON ccc.id_banco = b.id
+            LEFT JOIN cuentas_bancarias as cb ON ccc.id_ncuenta = cb.id;
+            WHERE ccc.id = \'1\'')
+ 4 APPPATH\Models\ConfiguradorCartolaModel.php(46): CodeIgniter\Database\BaseConnection->query('SELECT ccc.*, b.banco, cb.numero_cuenta FROM `configuracion_cartola_cabecera` as ccc
+            LEFT JOIN bancos as b ON ccc.id_banco = b.id
+            LEFT JOIN cuentas_bancarias as cb ON ccc.id_ncuenta = cb.id;
+            WHERE ccc.id = ?', [...])
+ 5 APPPATH\Controllers\Configurador_cartola.php(144): App\Models\ConfiguradorCartolaModel->configuracion_cartola_cabecera('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->detalle_configuracion_cartolas('1')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 17:09:38 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: POST, Route: guardar_configuracion_cartola/guardar_configuracion_cartola]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Configurador_cartola.php(100): CodeIgniter\Model->__call('insertar_configuracion_cartola_resumen', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->guardar_configuracion_cartola()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 17:10:11 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: POST, Route: guardar_configuracion_cartola/guardar_configuracion_cartola]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Configurador_cartola.php(100): CodeIgniter\Model->__call('insertar_configuracion_cartola_resumen', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->guardar_configuracion_cartola()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 17:14:58 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: POST, Route: guardar_configuracion_cartola/guardar_configuracion_cartola]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Configurador_cartola.php(100): CodeIgniter\Model->__call('insertar_configuracion_cartola_resumen', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->guardar_configuracion_cartola()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-08 19:26:29 --> Unknown column 'id_cuenta' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT *
+            FROM configuracion_cartola_cabecera
+            WHERE estado = 1
+            AND id_cuenta = \'1\'          
+            ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT *
+            FROM configuracion_cartola_cabecera
+            WHERE estado = 1
+            AND id_cuenta = \'1\'          
+            ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT *
+            FROM configuracion_cartola_cabecera
+            WHERE estado = 1
+            AND id_cuenta = \'1\'          
+            ')
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(257): CodeIgniter\Database\BaseConnection->query('
+            SELECT *
+            FROM configuracion_cartola_cabecera
+            WHERE estado = 1
+            AND id_cuenta = ?          
+            ', [...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(96): App\Models\ProcesadorCartolasModel->obtener_configuracion('1')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->obtener_configuracion()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-08 19:46:54 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '?         
+            AND tipo_archivo = ?' at line 4
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT *
+            FROM configuracion_cartola_cabecera
+            WHERE estado = 1
+            AND id_ncuenta = ?         
+            AND tipo_archivo = ? 
+            ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT *
+            FROM configuracion_cartola_cabecera
+            WHERE estado = 1
+            AND id_ncuenta = ?         
+            AND tipo_archivo = ? 
+            ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT *
+            FROM configuracion_cartola_cabecera
+            WHERE estado = 1
+            AND id_ncuenta = ?         
+            AND tipo_archivo = ? 
+            ')
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(258): CodeIgniter\Database\BaseConnection->query('
+            SELECT *
+            FROM configuracion_cartola_cabecera
+            WHERE estado = 1
+            AND id_ncuenta = ?         
+            AND tipo_archivo = ? 
+            ', [...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(108): App\Models\ProcesadorCartolasModel->obtener_configuracion('1', 'xlsx')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->obtener_configuracion()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 20:43:37 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: Previsualizar_importancion_xlsx_bice/mostrar_cartola_procesada/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Procesador_cartolas.php(137): CodeIgniter\Model->__call('leer_cabecera_cartola_banco_bice', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->previsualizar_cartola_xlsx_banco_bice('1')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 20:57:55 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: Previsualizar_importancion_xlsx_bice/mostrar_cartola_procesada/2]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Procesador_cartolas.php(137): CodeIgniter\Model->__call('leer_cabecera_cartola_banco_bice', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->previsualizar_cartola_xlsx_banco_bice('2')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 21:27:28 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: Previsualizar_importancion_xlsx_bice/mostrar_cartola_procesada/3]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Procesador_cartolas.php(137): CodeIgniter\Model->__call('leer_cabecera_cartola_banco_bice', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->previsualizar_cartola_xlsx_banco_bice('3')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-08 21:30:01 --> Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('UPDATE `cartola_cabecera_temp_banco_bice` SET `estado` = \'CONFIRMADA\'
+WHERE `id` = \'4\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `cartola_cabecera_temp_banco_bice` SET `estado` = \'CONFIRMADA\'
+WHERE `id` = \'4\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `cartola_cabecera_temp_banco_bice` SET `estado` = \'CONFIRMADA\'
+WHERE `id` = \'4\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `cartola_cabecera_temp_banco_bice` SET `estado` = :estado:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(124): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(401): App\Models\ProcesadorCartolasModel->actualizar_cabecera_banco_bice_xlsx('4', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->accion_xlsx_banco_bice()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 21:30:01 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+[Method: POST, Route: procesador_cartolas/accion_xlsx_banco_bice]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `cartola_cabecera_temp_banco_bice` SET `estado` = :estado:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\ProcesadorCartolasModel.php(124): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Procesador_cartolas.php(401): App\Models\ProcesadorCartolasModel->actualizar_cabecera_banco_bice_xlsx('4', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->accion_xlsx_banco_bice()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 21:30:01 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `cartola_cabecera_temp_banco_bice` SET `estado` = \'CONFIRMADA\'
+WHERE `id` = \'4\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `cartola_cabecera_temp_banco_bice` SET `estado` = \'CONFIRMADA\'
+WHERE `id` = \'4\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `cartola_cabecera_temp_banco_bice` SET `estado` = :estado:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(124): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(401): App\Models\ProcesadorCartolasModel->actualizar_cabecera_banco_bice_xlsx('4', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->accion_xlsx_banco_bice()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 21:30:01 --> [Caused by] mysqli_sql_exception: Table 'sistema.cartola_cabecera_temp_banco_bice' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('UPDATE `cartola_cabecera_temp_banco_bice` SET `estado` = \'CONFIRMADA\'
+WHERE `id` = \'4\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `cartola_cabecera_temp_banco_bice` SET `estado` = \'CONFIRMADA\'
+WHERE `id` = \'4\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `cartola_cabecera_temp_banco_bice` SET `estado` = \'CONFIRMADA\'
+WHERE `id` = \'4\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `cartola_cabecera_temp_banco_bice` SET `estado` = :estado:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(124): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(401): App\Models\ProcesadorCartolasModel->actualizar_cabecera_banco_bice_xlsx('4', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->accion_xlsx_banco_bice()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-08 21:45:53 --> PhpOffice\PhpSpreadsheet\Exception: Cell coordinate can not be zero-length string
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in VENDORPATH\phpoffice\phpspreadsheet\src\PhpSpreadsheet\Cell\Coordinate.php on line 46.
+ 1 VENDORPATH\phpoffice\phpspreadsheet\src\PhpSpreadsheet\Cell\Coordinate.php(61): PhpOffice\PhpSpreadsheet\Cell\Coordinate::coordinateFromString('')
+ 2 VENDORPATH\phpoffice\phpspreadsheet\src\PhpSpreadsheet\Worksheet\Worksheet.php(1286): PhpOffice\PhpSpreadsheet\Cell\Coordinate::indexesFromString('')
+ 3 VENDORPATH\phpoffice\phpspreadsheet\src\PhpSpreadsheet\Worksheet\Worksheet.php(1200): PhpOffice\PhpSpreadsheet\Worksheet\Worksheet->createNewCell('')
+ 4 APPPATH\Controllers\Procesador_cartolas.php(613): PhpOffice\PhpSpreadsheet\Worksheet\Worksheet->getCell('')
+ 5 APPPATH\Controllers\Procesador_cartolas.php(273): App\Controllers\Procesador_cartolas->ProcesarXlxs('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/itau/xlsx/1780955153_Itau_Cartola0202506806_30ABR2026.xlsx', '2', '6', 'xlsx', '2')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,43 @@
+CRITICAL - 2026-07-02 13:25:29 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 1325.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Procesador_cartolas')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Procesador_cartolas')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Procesador_cartolas')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('procesador_cartolas/importar_cartola')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-02 13:27:14 --> ErrorException: Array to string conversion
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 566.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(566): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 566)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(545): App\Controllers\Procesador_cartolas->testPdf('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782998834_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-02 13:49:36 --> Error: Call to undefined method App\Controllers\Procesador_cartolas::ProcesarPdf()
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 544.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-02 13:49:50 --> Error: Call to undefined method App\Controllers\Procesador_cartolas::ProcesarPdf()
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 544.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

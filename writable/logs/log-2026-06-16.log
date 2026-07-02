@@ -1,0 +1,99 @@
+ERROR - 2026-06-16 16:07:19 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-16 16:07:19 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-16 16:07:19 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-16 16:07:19 --> LOGIN BD: master
+ERROR - 2026-06-16 16:07:19 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-16 16:07:19 --> LOGIN EXITOSO
+CRITICAL - 2026-06-16 18:44:23 --> ErrorException: Undefined variable $resultado
+[Method: GET, Route: Procesador_cartolas/guardar_flexline/4]
+in APPPATH\Controllers\Procesador_cartolas.php on line 284.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(284): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $resultado', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 284)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('4')
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-16 18:44:48 --> ErrorException: Undefined variable $resultado
+[Method: GET, Route: Procesador_cartolas/guardar_flexline/2]
+in APPPATH\Controllers\Procesador_cartolas.php on line 284.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(284): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $resultado', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 284)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('2')
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-16 18:45:12 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-16 18:45:12 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-16 18:45:12 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-16 18:45:12 --> LOGIN BD: master
+ERROR - 2026-06-16 18:45:12 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-16 18:45:12 --> LOGIN EXITOSO
+ERROR - 2026-06-16 20:31:36 --> Column 'cartola' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `con_enccar` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', NULL, \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `con_enccar` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', NULL, \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `con_enccar` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', NULL, \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `con_enccar` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (:empresa:, :fecha_inicio:, :cuenta:, :cartola:, :fecha_final:, :saldo_inicio:, :saldo_final:, :estado:, :fecha_modif:, :usuario_modif:, :id_seg_empresa:, :id_con_ctacon:, :id_seg_usuario:, :id_flexline:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(373): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(192): App\Models\ProcesadorCartolasModel->insert_cabecera_flexline([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('5')
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-16 20:31:36 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'cartola' cannot be null
+[Method: GET, Route: Procesador_cartolas/guardar_flexline/5]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `con_enccar` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (:empresa:, :fecha_inicio:, :cuenta:, :cartola:, :fecha_final:, :saldo_inicio:, :saldo_final:, :estado:, :fecha_modif:, :usuario_modif:, :id_seg_empresa:, :id_con_ctacon:, :id_seg_usuario:, :id_flexline:)', [...], false)
+ 2 APPPATH\Models\ProcesadorCartolasModel.php(373): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Procesador_cartolas.php(192): App\Models\ProcesadorCartolasModel->insert_cabecera_flexline([...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('5')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-16 20:31:36 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'cartola' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `con_enccar` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', NULL, \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `con_enccar` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', NULL, \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `con_enccar` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (:empresa:, :fecha_inicio:, :cuenta:, :cartola:, :fecha_final:, :saldo_inicio:, :saldo_final:, :estado:, :fecha_modif:, :usuario_modif:, :id_seg_empresa:, :id_con_ctacon:, :id_seg_usuario:, :id_flexline:)', [...], false)
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(373): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(192): App\Models\ProcesadorCartolasModel->insert_cabecera_flexline([...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('5')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-16 20:31:36 --> [Caused by] mysqli_sql_exception: Column 'cartola' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `con_enccar` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', NULL, \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `con_enccar` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', NULL, \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `con_enccar` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', NULL, \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `con_enccar` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (:empresa:, :fecha_inicio:, :cuenta:, :cartola:, :fecha_final:, :saldo_inicio:, :saldo_final:, :estado:, :fecha_modif:, :usuario_modif:, :id_seg_empresa:, :id_con_ctacon:, :id_seg_usuario:, :id_flexline:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(373): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(192): App\Models\ProcesadorCartolasModel->insert_cabecera_flexline([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('5')
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

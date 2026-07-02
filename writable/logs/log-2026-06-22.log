@@ -1,0 +1,46 @@
+ERROR - 2026-06-22 13:19:30 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-22 13:19:30 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-22 13:19:30 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-22 13:19:30 --> LOGIN BD: master
+ERROR - 2026-06-22 13:19:30 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-22 13:19:30 --> LOGIN EXITOSO
+CRITICAL - 2026-06-22 16:04:49 --> Error: Call to undefined method App\Controllers\Procesador_cartolas::limpiar_fecha()
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 1238.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(944): App\Controllers\Procesador_cartolas->limpiar_cabecera_xlsx([...])
+ 2 APPPATH\Controllers\Procesador_cartolas.php(495): App\Controllers\Procesador_cartolas->ProcesarXlxs('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/security/xlsx/1782144289_Security_Cartola_ Abril2026.xlsx', '4', '7', 'xlsx', '5')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-22 16:12:00 --> Error: Call to undefined method App\Controllers\Procesador_cartolas::normalizarFecha()
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 1325.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(1005): App\Controllers\Procesador_cartolas->limpiarFechaExcel(Object(PhpOffice\PhpSpreadsheet\Cell\Cell))
+ 2 APPPATH\Controllers\Procesador_cartolas.php(495): App\Controllers\Procesador_cartolas->ProcesarXlxs('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/security/xlsx/1782144720_Security_Cartola_ Abril2026.xlsx', '4', '7', 'xlsx', '5')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-22 16:13:17 --> Error: Call to undefined method App\Controllers\Procesador_cartolas::normalizarFecha()
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 1325.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(1005): App\Controllers\Procesador_cartolas->limpiarFechaExcel(Object(PhpOffice\PhpSpreadsheet\Cell\Cell))
+ 2 APPPATH\Controllers\Procesador_cartolas.php(495): App\Controllers\Procesador_cartolas->ProcesarXlxs('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/security/xlsx/1782144797_Security_Cartola_ Abril2026.xlsx', '4', '7', 'xlsx', '5')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

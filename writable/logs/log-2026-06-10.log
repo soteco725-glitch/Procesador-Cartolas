@@ -1,0 +1,249 @@
+ERROR - 2026-06-10 13:22:36 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-10 13:22:36 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-10 13:22:36 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-10 13:22:36 --> LOGIN BD: master
+ERROR - 2026-06-10 13:22:36 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-10 13:22:36 --> LOGIN EXITOSO
+CRITICAL - 2026-06-10 13:22:44 --> TypeError: number_format(): Argument #1 ($num) must be of type float, string given
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco/1]
+in APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php on line 228.
+ 1 APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php(228): number_format('A', 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\detalle_cartola_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/detalle_cartola_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/detalle_cartola_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(443): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-10 13:23:39 --> TypeError: number_format(): Argument #1 ($num) must be of type float, string given
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco/1]
+in APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php on line 228.
+ 1 APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php(228): number_format('A', 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\detalle_cartola_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/detalle_cartola_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/detalle_cartola_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(443): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-10 13:23:40 --> TypeError: number_format(): Argument #1 ($num) must be of type float, string given
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco/1]
+in APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php on line 228.
+ 1 APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php(228): number_format('A', 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\detalle_cartola_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/detalle_cartola_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/detalle_cartola_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(443): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-10 13:23:53 --> TypeError: number_format(): Argument #1 ($num) must be of type float, string given
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco/1]
+in APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php on line 228.
+ 1 APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php(228): number_format('A', 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\detalle_cartola_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/detalle_cartola_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/detalle_cartola_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(443): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-10 13:23:54 --> TypeError: number_format(): Argument #1 ($num) must be of type float, string given
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco/1]
+in APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php on line 228.
+ 1 APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php(228): number_format('A', 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\detalle_cartola_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/detalle_cartola_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/detalle_cartola_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(443): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-10 15:55:20 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-10 15:55:20 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-10 15:55:20 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-10 15:55:20 --> LOGIN BD: master
+ERROR - 2026-06-10 15:55:20 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-10 15:55:20 --> LOGIN EXITOSO
+ERROR - 2026-06-10 16:30:03 --> Table 'sistema.cartolas_cabecera' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('UPDATE `cartolas_cabecera` SET `num_cartola` = \'33\', `cliente` = \'SOC DE TRANSPORTE CHARRIOT LTDA \', `cuenta` = \'0-009-0151201-3\', `saldo_inicial` = \'168842605\', `saldo_final` = \'158068133\', `fecha_desde` = \'2026-06-11\', `fecha_hasta` = \'2026-06-13\'
+WHERE `id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `cartolas_cabecera` SET `num_cartola` = \'33\', `cliente` = \'SOC DE TRANSPORTE CHARRIOT LTDA \', `cuenta` = \'0-009-0151201-3\', `saldo_inicial` = \'168842605\', `saldo_final` = \'158068133\', `fecha_desde` = \'2026-06-11\', `fecha_hasta` = \'2026-06-13\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `cartolas_cabecera` SET `num_cartola` = \'33\', `cliente` = \'SOC DE TRANSPORTE CHARRIOT LTDA \', `cuenta` = \'0-009-0151201-3\', `saldo_inicial` = \'168842605\', `saldo_final` = \'158068133\', `fecha_desde` = \'2026-06-11\', `fecha_hasta` = \'2026-06-13\'
+WHERE `id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `cartolas_cabecera` SET `num_cartola` = :num_cartola:, `cliente` = :cliente:, `cuenta` = :cuenta:, `saldo_inicial` = :saldo_inicial:, `saldo_final` = :saldo_final:, `fecha_desde` = :fecha_desde:, `fecha_hasta` = :fecha_hasta:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(278): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(180): App\Models\ProcesadorCartolasModel->actulizar_cabecera_banco_xlsx('1', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->actualizar_cabecera_cartola()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-10 16:30:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.cartolas_cabecera' doesn't exist
+[Method: POST, Route: procesador_cartolas/actualizar_cabecera_cartola]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `cartolas_cabecera` SET `num_cartola` = :num_cartola:, `cliente` = :cliente:, `cuenta` = :cuenta:, `saldo_inicial` = :saldo_inicial:, `saldo_final` = :saldo_final:, `fecha_desde` = :fecha_desde:, `fecha_hasta` = :fecha_hasta:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\ProcesadorCartolasModel.php(278): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Procesador_cartolas.php(180): App\Models\ProcesadorCartolasModel->actulizar_cabecera_banco_xlsx('1', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->actualizar_cabecera_cartola()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-10 16:30:03 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.cartolas_cabecera' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `cartolas_cabecera` SET `num_cartola` = \'33\', `cliente` = \'SOC DE TRANSPORTE CHARRIOT LTDA \', `cuenta` = \'0-009-0151201-3\', `saldo_inicial` = \'168842605\', `saldo_final` = \'158068133\', `fecha_desde` = \'2026-06-11\', `fecha_hasta` = \'2026-06-13\'
+WHERE `id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `cartolas_cabecera` SET `num_cartola` = \'33\', `cliente` = \'SOC DE TRANSPORTE CHARRIOT LTDA \', `cuenta` = \'0-009-0151201-3\', `saldo_inicial` = \'168842605\', `saldo_final` = \'158068133\', `fecha_desde` = \'2026-06-11\', `fecha_hasta` = \'2026-06-13\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `cartolas_cabecera` SET `num_cartola` = :num_cartola:, `cliente` = :cliente:, `cuenta` = :cuenta:, `saldo_inicial` = :saldo_inicial:, `saldo_final` = :saldo_final:, `fecha_desde` = :fecha_desde:, `fecha_hasta` = :fecha_hasta:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(278): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(180): App\Models\ProcesadorCartolasModel->actulizar_cabecera_banco_xlsx('1', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->actualizar_cabecera_cartola()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-10 16:30:03 --> [Caused by] mysqli_sql_exception: Table 'sistema.cartolas_cabecera' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('UPDATE `cartolas_cabecera` SET `num_cartola` = \'33\', `cliente` = \'SOC DE TRANSPORTE CHARRIOT LTDA \', `cuenta` = \'0-009-0151201-3\', `saldo_inicial` = \'168842605\', `saldo_final` = \'158068133\', `fecha_desde` = \'2026-06-11\', `fecha_hasta` = \'2026-06-13\'
+WHERE `id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `cartolas_cabecera` SET `num_cartola` = \'33\', `cliente` = \'SOC DE TRANSPORTE CHARRIOT LTDA \', `cuenta` = \'0-009-0151201-3\', `saldo_inicial` = \'168842605\', `saldo_final` = \'158068133\', `fecha_desde` = \'2026-06-11\', `fecha_hasta` = \'2026-06-13\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `cartolas_cabecera` SET `num_cartola` = \'33\', `cliente` = \'SOC DE TRANSPORTE CHARRIOT LTDA \', `cuenta` = \'0-009-0151201-3\', `saldo_inicial` = \'168842605\', `saldo_final` = \'158068133\', `fecha_desde` = \'2026-06-11\', `fecha_hasta` = \'2026-06-13\'
+WHERE `id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `cartolas_cabecera` SET `num_cartola` = :num_cartola:, `cliente` = :cliente:, `cuenta` = :cuenta:, `saldo_inicial` = :saldo_inicial:, `saldo_final` = :saldo_final:, `fecha_desde` = :fecha_desde:, `fecha_hasta` = :fecha_hasta:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(278): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(180): App\Models\ProcesadorCartolasModel->actulizar_cabecera_banco_xlsx('1', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->actualizar_cabecera_cartola()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-10 16:42:34 --> ErrorException: Undefined variable $m
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco/1]
+in APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php on line 161.
+ 1 APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php(161): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $m', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\detalle_cartola_banco.php', 161)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\detalle_cartola_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/detalle_cartola_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/detalle_cartola_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(469): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-10 19:31:49 --> ErrorException: Undefined variable $c
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco/1]
+in APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php on line 125.
+ 1 APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php(125): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $c', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\detalle_cartola_banco.php', 125)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\detalle_cartola_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/detalle_cartola_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/detalle_cartola_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(469): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-10 19:32:11 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-10 19:32:11 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-10 19:32:11 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-10 19:32:11 --> LOGIN BD: master
+ERROR - 2026-06-10 19:32:11 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-10 19:32:11 --> LOGIN EXITOSO
+CRITICAL - 2026-06-10 20:10:27 --> ErrorException: Undefined variable $m
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco/1]
+in APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php on line 162.
+ 1 APPPATH\Views\Procesador_cartolas\detalle_cartola_banco.php(162): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $m', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\detalle_cartola_banco.php', 162)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\detalle_cartola_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/detalle_cartola_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/detalle_cartola_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(469): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-10 21:53:28 --> Undefined array key "empresa"

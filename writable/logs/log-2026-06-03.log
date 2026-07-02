@@ -1,0 +1,107 @@
+ERROR - 2026-06-03 14:40:18 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-03 14:40:18 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-03 14:40:18 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-03 14:40:18 --> LOGIN BD: master
+ERROR - 2026-06-03 14:40:18 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-03 14:40:18 --> LOGIN EXITOSO
+CRITICAL - 2026-06-03 14:50:10 --> Error: Call to undefined method App\Controllers\Configurador_cartola::get_menu_by_perfil()
+[Method: GET, Route: Configurador_cartola/index]
+in APPPATH\Controllers\Configurador_cartola.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 14:50:11 --> Error: Call to undefined method App\Controllers\Configurador_cartola::get_menu_by_perfil()
+[Method: GET, Route: Configurador_cartola/index]
+in APPPATH\Controllers\Configurador_cartola.php on line 18.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 19:31:40 --> ErrorException: Undefined property: App\Controllers\Configurador_cartola::$input
+[Method: POST, Route: guardar_configuracion_cartola/guardar_configuracion_cartola]
+in APPPATH\Controllers\Configurador_cartola.php on line 44.
+ 1 APPPATH\Controllers\Configurador_cartola.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Configurador_cartola::$input', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Configurador_cartola.php', 44)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->guardar_configuracion_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 20:18:49 --> Error: Class "App\Models\ConfiguradorCartolaModel" not found
+[Method: POST, Route: guardar_configuracion_cartola/guardar_configuracion_cartola]
+in APPPATH\Controllers\Configurador_cartola.php on line 71.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->guardar_configuracion_cartola()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 20:19:26 --> Error: Class "App\Models\ConfiguradorCartolasModel" not found
+[Method: POST, Route: guardar_configuracion_cartola/guardar_configuracion_cartola]
+in APPPATH\Controllers\Configurador_cartola.php on line 71.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->guardar_configuracion_cartola()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 20:19:59 --> Error: Class "App\Models\ConfiguradorCartolasModel" not found
+[Method: POST, Route: guardar_configuracion_cartola/guardar_configuracion_cartola]
+in APPPATH\Controllers\Configurador_cartola.php on line 71.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->guardar_configuracion_cartola()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 20:21:00 --> Error: Class "App\Models\ConfiguradorCartolasModel" not found
+[Method: POST, Route: guardar_configuracion_cartola/guardar_configuracion_cartola]
+in APPPATH\Controllers\Configurador_cartola.php on line 71.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->guardar_configuracion_cartola()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 20:24:06 --> ErrorException: Undefined variable $idConfiguracion
+[Method: POST, Route: guardar_configuracion_cartola/guardar_configuracion_cartola]
+in APPPATH\Controllers\Configurador_cartola.php on line 75.
+ 1 APPPATH\Controllers\Configurador_cartola.php(75): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $idConfiguracion', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Configurador_cartola.php', 75)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->guardar_configuracion_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 20:32:54 --> ErrorException: Undefined variable $idCabecera
+[Method: POST, Route: guardar_configuracion_cartola/guardar_configuracion_cartola]
+in APPPATH\Controllers\Configurador_cartola.php on line 86.
+ 1 APPPATH\Controllers\Configurador_cartola.php(86): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $idCabecera', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Configurador_cartola.php', 86)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->guardar_configuracion_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-03 20:33:49 --> ErrorException: Undefined variable $ConfiguradorCartolasModel
+[Method: POST, Route: guardar_configuracion_cartola/guardar_configuracion_cartola]
+in APPPATH\Controllers\Configurador_cartola.php on line 89.
+ 1 APPPATH\Controllers\Configurador_cartola.php(89): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $ConfiguradorCartolasModel', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Configurador_cartola.php', 89)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Configurador_cartola->guardar_configuracion_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Configurador_cartola))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

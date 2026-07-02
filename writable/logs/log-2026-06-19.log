@@ -1,0 +1,223 @@
+ERROR - 2026-06-19 13:07:38 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-19 13:07:38 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-19 13:07:38 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-19 13:07:38 --> LOGIN BD: master
+ERROR - 2026-06-19 13:07:38 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-19 13:07:38 --> LOGIN EXITOSO
+CRITICAL - 2026-06-19 14:42:54 --> ErrorException: Undefined array key "num_cartola"
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 1026.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(1026): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "num_cartola"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 1026)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(494): App\Controllers\Procesador_cartolas->ProcesarXlxs('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/santander/xlsx/1781880174_1781039465_Copia de CartolaHistCtaCte-000901512013-0088-20260508.xlsx', '3', '3', 'xlsx', '4')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-19 16:54:47 --> ErrorException: Trying to access array offset on value of type null
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Models\ProcesadorCartolasModel.php on line 83.
+ 1 APPPATH\Models\ProcesadorCartolasModel.php(83): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Models\\ProcesadorCartolasModel.php', 83)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(521): App\Models\ProcesadorCartolasModel->insertar_cartola_movimiento(19, null)
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-19 16:56:44 --> ErrorException: Undefined array key "fecha"
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Models\ProcesadorCartolasModel.php on line 83.
+ 1 APPPATH\Models\ProcesadorCartolasModel.php(83): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "fecha"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Models\\ProcesadorCartolasModel.php', 83)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(521): App\Models\ProcesadorCartolasModel->insertar_cartola_movimiento(20, [...])
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-19 20:10:35 --> MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT 
+                *
+            FROM 
+              cartola_movimiento_temp_banco WHERE id_cartola_cabecera_temp = \'32\'           
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT 
+                *
+            FROM 
+              cartola_movimiento_temp_banco WHERE id_cartola_cabecera_temp = \'32\'           
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT 
+                *
+            FROM 
+              cartola_movimiento_temp_banco WHERE id_cartola_cabecera_temp = \'32\'           
+        ')
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(113): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_movimiento_temp_banco WHERE id_cartola_cabecera_temp = ?           
+        ', [...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(664): App\Models\ProcesadorCartolasModel->leer_movimientos_cartola_banco('32')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('32')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-19 20:10:35 --> CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco/32]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\ProcesadorCartolasModel.php(113): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_movimiento_temp_banco WHERE id_cartola_cabecera_temp = ?           
+        ', [...])
+ 2 APPPATH\Controllers\Procesador_cartolas.php(664): App\Models\ProcesadorCartolasModel->leer_movimientos_cartola_banco('32')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('32')
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-19 20:10:35 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT 
+                *
+            FROM 
+              cartola_movimiento_temp_banco WHERE id_cartola_cabecera_temp = \'32\'           
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT 
+                *
+            FROM 
+              cartola_movimiento_temp_banco WHERE id_cartola_cabecera_temp = \'32\'           
+        ')
+ 3 APPPATH\Models\ProcesadorCartolasModel.php(113): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_movimiento_temp_banco WHERE id_cartola_cabecera_temp = ?           
+        ', [...])
+ 4 APPPATH\Controllers\Procesador_cartolas.php(664): App\Models\ProcesadorCartolasModel->leer_movimientos_cartola_banco('32')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('32')
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-19 20:10:35 --> [Caused by] mysqli_sql_exception: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT 
+                *
+            FROM 
+              cartola_movimiento_temp_banco WHERE id_cartola_cabecera_temp = \'32\'           
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT 
+                *
+            FROM 
+              cartola_movimiento_temp_banco WHERE id_cartola_cabecera_temp = \'32\'           
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT 
+                *
+            FROM 
+              cartola_movimiento_temp_banco WHERE id_cartola_cabecera_temp = \'32\'           
+        ')
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(113): CodeIgniter\Database\BaseConnection->query('
+            SELECT 
+                *
+            FROM 
+              cartola_movimiento_temp_banco WHERE id_cartola_cabecera_temp = ?           
+        ', [...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(664): App\Models\ProcesadorCartolasModel->leer_movimientos_cartola_banco('32')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('32')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-19 20:10:53 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-19 20:10:53 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-19 20:10:57 --> Error connecting to the database: mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\codeigniter4\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\codeigniter4\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'sistema', 3306, '', 0)
+#1 C:\xampp\htdocs\codeigniter4\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\codeigniter4\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\codeigniter4\app\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('\r\n            S...', Array)
+#4 C:\xampp\htdocs\codeigniter4\app\Controllers\Login.php(47): App\Models\UsuarioModel->login('master')
+#5 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(951): App\Controllers\Login->auth()
+#6 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#7 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\codeigniter4\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\codeigniter4\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\codeigniter4\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\codeigniter4\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\codeigniter4\app\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('\r\n            S...', Array)
+#3 C:\xampp\htdocs\codeigniter4\app\Controllers\Login.php(47): App\Models\UsuarioModel->login('master')
+#4 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(951): App\Controllers\Login->auth()
+#5 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#6 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\codeigniter4\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+ERROR - 2026-06-19 20:10:57 --> ERROR LOGIN GENERAL: Unable to connect to the database.
+Main connection [MySQLi]: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión
+ERROR - 2026-06-19 20:10:57 --> TRACE: #0 C:\xampp\htdocs\codeigniter4\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#1 C:\xampp\htdocs\codeigniter4\app\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('\r\n            S...', Array)
+#2 C:\xampp\htdocs\codeigniter4\app\Controllers\Login.php(47): App\Models\UsuarioModel->login('master')
+#3 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(951): App\Controllers\Login->auth()
+#4 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#5 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\codeigniter4\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2026-06-19 20:11:14 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-19 20:11:14 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-19 20:11:14 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-19 20:11:14 --> LOGIN BD: master
+ERROR - 2026-06-19 20:11:14 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-19 20:11:14 --> LOGIN EXITOSO
+ERROR - 2026-06-19 20:11:23 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-19 20:11:23 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-19 20:11:23 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-19 20:11:23 --> LOGIN BD: master
+ERROR - 2026-06-19 20:11:23 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-19 20:11:23 --> LOGIN EXITOSO

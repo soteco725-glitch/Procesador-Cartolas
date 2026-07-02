@@ -1,0 +1,268 @@
+CRITICAL - 2026-05-26 13:10:59 --> CodeIgniter\Exceptions\CriticalError: The required PHP extension "sqlsrv" is not loaded. Install and enable it to use "SQLSRV" driver.
+[Method: POST, Route: usuario/buscar_usuario]
+in SYSTEMPATH\Database\Database.php on line 186.
+ 1 SYSTEMPATH\Database\Database.php(59): CodeIgniter\Database\Database->checkDbExtension('SQLSRV')
+ 2 SYSTEMPATH\Database\Config.php(82): CodeIgniter\Database\Database->load([...], 'flex')
+ 3 APPPATH\Models\UsuarioModel.php(58): CodeIgniter\Database\Config::connect('flex')
+ 4 APPPATH\Controllers\Usuario.php(37): App\Models\UsuarioModel->allFilteredflexline('EMPLEADO', '5749783')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->nuevo_usuario()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 13:14:01 --> CodeIgniter\Exceptions\ConfigException: Invalid DBDriver name: "ODBC"
+[Method: POST, Route: usuario/buscar_usuario]
+in SYSTEMPATH\Database\Database.php on line 176.
+ 1 SYSTEMPATH\Database\Database.php(59): CodeIgniter\Database\Database->checkDbExtension('ODBC')
+ 2 SYSTEMPATH\Database\Config.php(82): CodeIgniter\Database\Database->load([...], 'flex')
+ 3 APPPATH\Models\UsuarioModel.php(58): CodeIgniter\Database\Config::connect('flex')
+ 4 APPPATH\Controllers\Usuario.php(37): App\Models\UsuarioModel->allFilteredflexline('EMPLEADO', '5749783')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->nuevo_usuario()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 13:15:35 --> CodeIgniter\Exceptions\ConfigException: Invalid DBDriver name: "ODBC"
+[Method: POST, Route: usuario/buscar_usuario]
+in SYSTEMPATH\Database\Database.php on line 176.
+ 1 SYSTEMPATH\Database\Database.php(59): CodeIgniter\Database\Database->checkDbExtension('ODBC')
+ 2 SYSTEMPATH\Database\Config.php(82): CodeIgniter\Database\Database->load([...], 'flex')
+ 3 APPPATH\Models\UsuarioModel.php(58): CodeIgniter\Database\Config::connect('flex')
+ 4 APPPATH\Controllers\Usuario.php(37): App\Models\UsuarioModel->allFilteredflexline('EMPLEADO', '5749783')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->nuevo_usuario()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 13:18:10 --> CodeIgniter\Exceptions\ConfigException: Invalid DBDriver name: "odbc"
+[Method: POST, Route: usuario/buscar_usuario]
+in SYSTEMPATH\Database\Database.php on line 176.
+ 1 SYSTEMPATH\Database\Database.php(59): CodeIgniter\Database\Database->checkDbExtension('odbc')
+ 2 SYSTEMPATH\Database\Config.php(82): CodeIgniter\Database\Database->load([...], 'flex')
+ 3 APPPATH\Models\UsuarioModel.php(58): CodeIgniter\Database\Config::connect('flex')
+ 4 APPPATH\Controllers\Usuario.php(37): App\Models\UsuarioModel->allFilteredflexline('EMPLEADO', '5749783')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->nuevo_usuario()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-26 14:29:16 --> Unknown column 'nombre' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:29:16\', \'2026-05-26 14:29:16\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:29:16\', \'2026-05-26 14:29:16\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:29:16\', \'2026-05-26 14:29:16\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (:nombre:, :email:, :perfil_id:, :rut:, :login:, :password:, :estado:, :created:, :updated:)', [...], false)
+ 5 APPPATH\Models\UsuarioModel.php(75): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 14:29:16 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nombre' in 'field list'
+[Method: POST, Route: usuario/guardar]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (:nombre:, :email:, :perfil_id:, :rut:, :login:, :password:, :estado:, :created:, :updated:)', [...], false)
+ 2 APPPATH\Models\UsuarioModel.php(75): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 14:29:16 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nombre' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:29:16\', \'2026-05-26 14:29:16\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:29:16\', \'2026-05-26 14:29:16\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (:nombre:, :email:, :perfil_id:, :rut:, :login:, :password:, :estado:, :created:, :updated:)', [...], false)
+ 4 APPPATH\Models\UsuarioModel.php(75): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 14:29:16 --> [Caused by] mysqli_sql_exception: Unknown column 'nombre' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:29:16\', \'2026-05-26 14:29:16\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:29:16\', \'2026-05-26 14:29:16\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:29:16\', \'2026-05-26 14:29:16\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (:nombre:, :email:, :perfil_id:, :rut:, :login:, :password:, :estado:, :created:, :updated:)', [...], false)
+ 5 APPPATH\Models\UsuarioModel.php(75): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-26 14:30:33 --> Unknown column 'nombre' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:30:33\', \'2026-05-26 14:30:33\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:30:33\', \'2026-05-26 14:30:33\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:30:33\', \'2026-05-26 14:30:33\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (:nombre:, :email:, :perfil_id:, :rut:, :login:, :password:, :estado:, :created:, :updated:)', [...], false)
+ 5 APPPATH\Models\UsuarioModel.php(62): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 14:30:33 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nombre' in 'field list'
+[Method: POST, Route: usuario/guardar]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (:nombre:, :email:, :perfil_id:, :rut:, :login:, :password:, :estado:, :created:, :updated:)', [...], false)
+ 2 APPPATH\Models\UsuarioModel.php(62): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 14:30:33 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'nombre' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:30:33\', \'2026-05-26 14:30:33\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:30:33\', \'2026-05-26 14:30:33\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (:nombre:, :email:, :perfil_id:, :rut:, :login:, :password:, :estado:, :created:, :updated:)', [...], false)
+ 4 APPPATH\Models\UsuarioModel.php(62): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 14:30:33 --> [Caused by] mysqli_sql_exception: Unknown column 'nombre' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:30:33\', \'2026-05-26 14:30:33\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:30:33\', \'2026-05-26 14:30:33\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:30:33\', \'2026-05-26 14:30:33\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `usuario` (`nombre`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (:nombre:, :email:, :perfil_id:, :rut:, :login:, :password:, :estado:, :created:, :updated:)', [...], false)
+ 5 APPPATH\Models\UsuarioModel.php(62): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 14:31:46 --> ErrorException: Undefined array key "nombre"
+[Method: POST, Route: usuario/guardar]
+in APPPATH\Models\UsuarioModel.php on line 64.
+ 1 APPPATH\Models\UsuarioModel.php(64): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nombre"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Models\\UsuarioModel.php', 64)
+ 2 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 14:32:11 --> ErrorException: Undefined array key "nombre"
+[Method: POST, Route: usuario/guardar]
+in APPPATH\Models\UsuarioModel.php on line 64.
+ 1 APPPATH\Models\UsuarioModel.php(64): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nombre"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Models\\UsuarioModel.php', 64)
+ 2 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-26 14:36:40 --> Column 'email' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `usuario` (`name`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:36:40\', \'2026-05-26 14:36:40\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `usuario` (`name`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:36:40\', \'2026-05-26 14:36:40\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `usuario` (`name`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:36:40\', \'2026-05-26 14:36:40\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `usuario` (`name`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (:name:, :email:, :perfil_id:, :rut:, :login:, :password:, :estado:, :created:, :updated:)', [...], false)
+ 5 APPPATH\Models\UsuarioModel.php(62): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 14:36:40 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'email' cannot be null
+[Method: POST, Route: usuario/guardar]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `usuario` (`name`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (:name:, :email:, :perfil_id:, :rut:, :login:, :password:, :estado:, :created:, :updated:)', [...], false)
+ 2 APPPATH\Models\UsuarioModel.php(62): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 14:36:40 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'email' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `usuario` (`name`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:36:40\', \'2026-05-26 14:36:40\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `usuario` (`name`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:36:40\', \'2026-05-26 14:36:40\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `usuario` (`name`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (:name:, :email:, :perfil_id:, :rut:, :login:, :password:, :estado:, :created:, :updated:)', [...], false)
+ 4 APPPATH\Models\UsuarioModel.php(62): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-26 14:36:40 --> [Caused by] mysqli_sql_exception: Column 'email' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `usuario` (`name`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:36:40\', \'2026-05-26 14:36:40\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `usuario` (`name`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:36:40\', \'2026-05-26 14:36:40\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `usuario` (`name`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (\'usuario prueba\', NULL, \'19\', \'21728205\', \'21728205\', \'15ffbdf7f6ddcd4c38bb45c2d35187be\', \'a\', \'2026-05-26 14:36:40\', \'2026-05-26 14:36:40\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `usuario` (`name`, `email`, `perfil_id`, `rut`, `login`, `password`, `estado`, `created`, `updated`) VALUES (:name:, :email:, :perfil_id:, :rut:, :login:, :password:, :estado:, :created:, :updated:)', [...], false)
+ 5 APPPATH\Models\UsuarioModel.php(62): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Usuario.php(77): App\Models\UsuarioModel->guardarUsuario([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->guardar()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-26 14:39:55 --> USERNAME RECIBIDO: 21728205
+ERROR - 2026-05-26 14:39:55 --> PASSWORD MD5: 15ffbdf7f6ddcd4c38bb45c2d35187be
+ERROR - 2026-05-26 14:39:55 --> USUARIO BD: Array
+(
+    [id] => 80
+    [login] => 21728205
+    [password] => 15ffbdf7f6ddcd4c38bb45c2d35187be
+    [perfil_id] => 24
+)
+
+ERROR - 2026-05-26 14:39:55 --> LOGIN BD: 21728205
+ERROR - 2026-05-26 14:39:55 --> PASSWORD BD: 15ffbdf7f6ddcd4c38bb45c2d35187be
+ERROR - 2026-05-26 14:39:55 --> LOGIN EXITOSO
+ERROR - 2026-05-26 14:52:48 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-26 14:52:48 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-26 14:52:48 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-26 14:52:48 --> LOGIN BD: master
+ERROR - 2026-05-26 14:52:48 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-26 14:52:48 --> LOGIN EXITOSO
+CRITICAL - 2026-05-26 19:48:22 --> TypeError: number_format(): Argument #1 ($num) must be of type float, string given
+[Method: CLI, Route: excel:procesar]
+in APPPATH\Commands\ExcelProcesar.php on line 191.
+ 1 APPPATH\Commands\ExcelProcesar.php(191): number_format('', 0, ',', '.')
+ 2 SYSTEMPATH\CLI\Commands.php(74): App\Commands\ExcelProcesar->run([])
+ 3 SYSTEMPATH\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('excel:procesar', [])
+ 4 SYSTEMPATH\Boot.php(442): CodeIgniter\CLI\Console->run()
+ 5 SYSTEMPATH\Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 6 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))

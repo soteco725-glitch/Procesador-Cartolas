@@ -1,0 +1,111 @@
+ERROR - 2026-05-27 13:14:06 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-27 13:14:06 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-27 13:14:06 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-27 13:14:06 --> LOGIN BD: master
+ERROR - 2026-05-27 13:14:06 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-27 13:14:06 --> LOGIN EXITOSO
+ERROR - 2026-05-27 13:17:24 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-27 13:17:24 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-27 13:17:24 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-27 13:17:24 --> LOGIN BD: master
+ERROR - 2026-05-27 13:17:24 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-27 13:17:24 --> LOGIN EXITOSO
+CRITICAL - 2026-05-27 15:27:56 --> ErrorException: Undefined array key "nombre"
+[Method: GET, Route: Procesador_cartolas/index]
+in APPPATH\Views\Procesador_cartolas\index.php on line 209.
+ 1 APPPATH\Views\Procesador_cartolas\index.php(209): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nombre"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\index.php', 209)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/index', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/index')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(23): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->index()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-27 15:28:07 --> ErrorException: Undefined array key "bancos"
+[Method: GET, Route: Procesador_cartolas/index]
+in APPPATH\Views\Procesador_cartolas\index.php on line 209.
+ 1 APPPATH\Views\Procesador_cartolas\index.php(209): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "bancos"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\index.php', 209)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/index', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/index')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(23): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->index()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-27 20:34:29 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-27 20:34:29 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-27 20:34:29 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-27 20:34:29 --> LOGIN BD: master
+ERROR - 2026-05-27 20:34:29 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-27 20:34:29 --> LOGIN EXITOSO
+CRITICAL - 2026-05-27 20:34:39 --> ErrorException: Undefined variable $banco_id
+[Method: GET, Route: Procesador_cartolas/index]
+in APPPATH\Views\Procesador_cartolas\index.php on line 221.
+ 1 APPPATH\Views\Procesador_cartolas\index.php(221): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $banco_id', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\index.php', 221)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/index', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/index')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(31): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->index()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-27 20:34:45 --> ErrorException: Undefined variable $banco_id
+[Method: GET, Route: Procesador_cartolas/index]
+in APPPATH\Views\Procesador_cartolas\index.php on line 221.
+ 1 APPPATH\Views\Procesador_cartolas\index.php(221): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $banco_id', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\index.php', 221)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/index', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/index')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(31): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->index()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,268 @@
+ERROR - 2026-06-30 13:32:39 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-30 13:32:39 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-30 13:32:39 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-30 13:32:39 --> LOGIN BD: master
+ERROR - 2026-06-30 13:32:39 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-30 13:32:39 --> LOGIN EXITOSO
+CRITICAL - 2026-06-30 15:01:43 --> ErrorException: Array to string conversion
+[Method: GET, Route: Procesador_cartolas/leer_archivo_txt]
+in APPPATH\Controllers\Procesador_cartolas.php on line 582.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(582): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 582)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->leer_archivo_txt()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-30 15:46:55 --> ErrorException: Undefined variable $ProcesadorCartolasModel
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 622.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(622): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $ProcesadorCartolasModel', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 622)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(537): App\Controllers\Procesador_cartolas->ProcesarTxt('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/santander/txt/1782834415_cartola_banco_santander.txt', '3', '3', 'txt')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-30 15:48:18 --> Operand should contain 1 column(s)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834498_cartola_banco_santander.txt\', \'3\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834498_cartola_banco_santander.txt\', \'3\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834498_cartola_banco_santander.txt\', \'3\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES (:num_cartola:, :cliente:, :cuenta:, :saldo_inicial:, :saldo_final:, :fecha_desde:, :fecha_hasta:, :ruta:, :id_banco:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(72): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(622): App\Models\ProcesadorCartolasModel->insertar_cartola_cabecera([...])
+ 7 APPPATH\Controllers\Procesador_cartolas.php(537): App\Controllers\Procesador_cartolas->ProcesarTxt('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/santander/txt/1782834498_cartola_banco_santander.txt', '3', '3', 'txt')
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-30 15:48:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Operand should contain 1 column(s)
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES (:num_cartola:, :cliente:, :cuenta:, :saldo_inicial:, :saldo_final:, :fecha_desde:, :fecha_hasta:, :ruta:, :id_banco:)', [...], false)
+ 2 APPPATH\Models\ProcesadorCartolasModel.php(72): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Procesador_cartolas.php(622): App\Models\ProcesadorCartolasModel->insertar_cartola_cabecera([...])
+ 4 APPPATH\Controllers\Procesador_cartolas.php(537): App\Controllers\Procesador_cartolas->ProcesarTxt('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/santander/txt/1782834498_cartola_banco_santander.txt', '3', '3', 'txt')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-30 15:48:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Operand should contain 1 column(s)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834498_cartola_banco_santander.txt\', \'3\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834498_cartola_banco_santander.txt\', \'3\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES (:num_cartola:, :cliente:, :cuenta:, :saldo_inicial:, :saldo_final:, :fecha_desde:, :fecha_hasta:, :ruta:, :id_banco:)', [...], false)
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(72): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(622): App\Models\ProcesadorCartolasModel->insertar_cartola_cabecera([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(537): App\Controllers\Procesador_cartolas->ProcesarTxt('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/santander/txt/1782834498_cartola_banco_santander.txt', '3', '3', 'txt')
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-30 15:48:18 --> [Caused by] mysqli_sql_exception: Operand should contain 1 column(s)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834498_cartola_banco_santander.txt\', \'3\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834498_cartola_banco_santander.txt\', \'3\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834498_cartola_banco_santander.txt\', \'3\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES (:num_cartola:, :cliente:, :cuenta:, :saldo_inicial:, :saldo_final:, :fecha_desde:, :fecha_hasta:, :ruta:, :id_banco:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(72): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(622): App\Models\ProcesadorCartolasModel->insertar_cartola_cabecera([...])
+ 7 APPPATH\Controllers\Procesador_cartolas.php(537): App\Controllers\Procesador_cartolas->ProcesarTxt('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/santander/txt/1782834498_cartola_banco_santander.txt', '3', '3', 'txt')
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-30 15:50:38 --> Operand should contain 1 column(s)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834638_cartola_banco_santander.txt\', \'3\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834638_cartola_banco_santander.txt\', \'3\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834638_cartola_banco_santander.txt\', \'3\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES (:num_cartola:, :cliente:, :cuenta:, :saldo_inicial:, :saldo_final:, :fecha_desde:, :fecha_hasta:, :ruta:, :id_banco:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(72): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(622): App\Models\ProcesadorCartolasModel->insertar_cartola_cabecera([...])
+ 7 APPPATH\Controllers\Procesador_cartolas.php(537): App\Controllers\Procesador_cartolas->ProcesarTxt('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/santander/txt/1782834638_cartola_banco_santander.txt', '3', '3', 'txt')
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-30 15:50:38 --> CodeIgniter\Database\Exceptions\DatabaseException: Operand should contain 1 column(s)
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES (:num_cartola:, :cliente:, :cuenta:, :saldo_inicial:, :saldo_final:, :fecha_desde:, :fecha_hasta:, :ruta:, :id_banco:)', [...], false)
+ 2 APPPATH\Models\ProcesadorCartolasModel.php(72): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Procesador_cartolas.php(622): App\Models\ProcesadorCartolasModel->insertar_cartola_cabecera([...])
+ 4 APPPATH\Controllers\Procesador_cartolas.php(537): App\Controllers\Procesador_cartolas->ProcesarTxt('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/santander/txt/1782834638_cartola_banco_santander.txt', '3', '3', 'txt')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-30 15:50:38 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Operand should contain 1 column(s)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834638_cartola_banco_santander.txt\', \'3\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834638_cartola_banco_santander.txt\', \'3\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES (:num_cartola:, :cliente:, :cuenta:, :saldo_inicial:, :saldo_final:, :fecha_desde:, :fecha_hasta:, :ruta:, :id_banco:)', [...], false)
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(72): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(622): App\Models\ProcesadorCartolasModel->insertar_cartola_cabecera([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(537): App\Controllers\Procesador_cartolas->ProcesarTxt('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/santander/txt/1782834638_cartola_banco_santander.txt', '3', '3', 'txt')
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-30 15:50:38 --> [Caused by] mysqli_sql_exception: Operand should contain 1 column(s)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834638_cartola_banco_santander.txt\', \'3\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834638_cartola_banco_santander.txt\', \'3\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES ((\'CUENTA:\',\'0000000901512013\'), \'\', \'\', \'\', \'\', \'\', \'\', \'C:\\\\xampp\\\\htdocs\\\\codeigniter4\\\\writable\\\\uploads/bancos/santander/txt/1782834638_cartola_banco_santander.txt\', \'3\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cartola_cabecera_temp_banco` (`num_cartola`, `cliente`, `cuenta`, `saldo_inicial`, `saldo_final`, `fecha_desde`, `fecha_hasta`, `ruta`, `id_banco`) VALUES (:num_cartola:, :cliente:, :cuenta:, :saldo_inicial:, :saldo_final:, :fecha_desde:, :fecha_hasta:, :ruta:, :id_banco:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(72): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(622): App\Models\ProcesadorCartolasModel->insertar_cartola_cabecera([...])
+ 7 APPPATH\Controllers\Procesador_cartolas.php(537): App\Controllers\Procesador_cartolas->ProcesarTxt('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/santander/txt/1782834638_cartola_banco_santander.txt', '3', '3', 'txt')
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-30 15:54:16 --> ErrorException: Undefined variable $CartolaModel
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 658.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(658): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $CartolaModel', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 658)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(537): App\Controllers\Procesador_cartolas->ProcesarTxt('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/santander/txt/1782834856_cartola_banco_santander.txt', '3', '3', 'txt')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-30 16:49:41 --> Unknown column 'ea.estension' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT cctb.*, b.banco, ea.estension as tipo_archivo
+            FROM cartola_cabecera_temp_banco AS cctb 
+            LEFT JOIN bancos as b ON cctb.id_banco = b.id
+            LEFT JOIN extension_archivo as ea ON cctb.id_extension = ea.id
+            ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT cctb.*, b.banco, ea.estension as tipo_archivo
+            FROM cartola_cabecera_temp_banco AS cctb 
+            LEFT JOIN bancos as b ON cctb.id_banco = b.id
+            LEFT JOIN extension_archivo as ea ON cctb.id_extension = ea.id
+            ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT cctb.*, b.banco, ea.estension as tipo_archivo
+            FROM cartola_cabecera_temp_banco AS cctb 
+            LEFT JOIN bancos as b ON cctb.id_banco = b.id
+            LEFT JOIN extension_archivo as ea ON cctb.id_extension = ea.id
+            ')
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(126): CodeIgniter\Database\BaseConnection->query('
+            SELECT cctb.*, b.banco, ea.estension as tipo_archivo
+            FROM cartola_cabecera_temp_banco AS cctb 
+            LEFT JOIN bancos as b ON cctb.id_banco = b.id
+            LEFT JOIN extension_archivo as ea ON cctb.id_extension = ea.id
+            ')
+ 5 APPPATH\Controllers\Procesador_cartolas.php(761): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-30 16:49:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ea.estension' in 'field list'
+[Method: GET, Route: Procesador_cartolas/listado_cartolas]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\ProcesadorCartolasModel.php(126): CodeIgniter\Database\BaseConnection->query('
+            SELECT cctb.*, b.banco, ea.estension as tipo_archivo
+            FROM cartola_cabecera_temp_banco AS cctb 
+            LEFT JOIN bancos as b ON cctb.id_banco = b.id
+            LEFT JOIN extension_archivo as ea ON cctb.id_extension = ea.id
+            ')
+ 2 APPPATH\Controllers\Procesador_cartolas.php(761): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-30 16:49:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ea.estension' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT cctb.*, b.banco, ea.estension as tipo_archivo
+            FROM cartola_cabecera_temp_banco AS cctb 
+            LEFT JOIN bancos as b ON cctb.id_banco = b.id
+            LEFT JOIN extension_archivo as ea ON cctb.id_extension = ea.id
+            ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT cctb.*, b.banco, ea.estension as tipo_archivo
+            FROM cartola_cabecera_temp_banco AS cctb 
+            LEFT JOIN bancos as b ON cctb.id_banco = b.id
+            LEFT JOIN extension_archivo as ea ON cctb.id_extension = ea.id
+            ')
+ 3 APPPATH\Models\ProcesadorCartolasModel.php(126): CodeIgniter\Database\BaseConnection->query('
+            SELECT cctb.*, b.banco, ea.estension as tipo_archivo
+            FROM cartola_cabecera_temp_banco AS cctb 
+            LEFT JOIN bancos as b ON cctb.id_banco = b.id
+            LEFT JOIN extension_archivo as ea ON cctb.id_extension = ea.id
+            ')
+ 4 APPPATH\Controllers\Procesador_cartolas.php(761): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-30 16:49:41 --> [Caused by] mysqli_sql_exception: Unknown column 'ea.estension' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT cctb.*, b.banco, ea.estension as tipo_archivo
+            FROM cartola_cabecera_temp_banco AS cctb 
+            LEFT JOIN bancos as b ON cctb.id_banco = b.id
+            LEFT JOIN extension_archivo as ea ON cctb.id_extension = ea.id
+            ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT cctb.*, b.banco, ea.estension as tipo_archivo
+            FROM cartola_cabecera_temp_banco AS cctb 
+            LEFT JOIN bancos as b ON cctb.id_banco = b.id
+            LEFT JOIN extension_archivo as ea ON cctb.id_extension = ea.id
+            ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT cctb.*, b.banco, ea.estension as tipo_archivo
+            FROM cartola_cabecera_temp_banco AS cctb 
+            LEFT JOIN bancos as b ON cctb.id_banco = b.id
+            LEFT JOIN extension_archivo as ea ON cctb.id_extension = ea.id
+            ')
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(126): CodeIgniter\Database\BaseConnection->query('
+            SELECT cctb.*, b.banco, ea.estension as tipo_archivo
+            FROM cartola_cabecera_temp_banco AS cctb 
+            LEFT JOIN bancos as b ON cctb.id_banco = b.id
+            LEFT JOIN extension_archivo as ea ON cctb.id_extension = ea.id
+            ')
+ 5 APPPATH\Controllers\Procesador_cartolas.php(761): App\Models\ProcesadorCartolasModel->obtener_listado_cartolas()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->listado_cartolas()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

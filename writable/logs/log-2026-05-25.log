@@ -1,0 +1,335 @@
+ERROR - 2026-05-25 13:04:36 --> USERNAME RECIBIDO: Master
+ERROR - 2026-05-25 13:04:36 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 13:04:36 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-25 13:04:36 --> LOGIN BD: master
+ERROR - 2026-05-25 13:04:36 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 13:04:36 --> LOGIN NO COINCIDE
+ERROR - 2026-05-25 13:04:41 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-25 13:04:41 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 13:04:41 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-25 13:04:41 --> LOGIN BD: master
+ERROR - 2026-05-25 13:04:41 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 13:04:41 --> LOGIN EXITOSO
+ERROR - 2026-05-25 13:05:26 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-25 13:05:26 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 13:05:26 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-25 13:05:26 --> LOGIN BD: master
+ERROR - 2026-05-25 13:05:26 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 13:05:26 --> LOGIN EXITOSO
+ERROR - 2026-05-25 13:10:09 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-25 13:10:09 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 13:10:09 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-25 13:10:09 --> LOGIN BD: master
+ERROR - 2026-05-25 13:10:09 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 13:10:09 --> LOGIN EXITOSO
+CRITICAL - 2026-05-25 13:14:42 --> ErrorException: Attempt to read property "name" on array
+[Method: GET, Route: menu/editar/137]
+in APPPATH\Views\menu\editar_menu.php on line 132.
+ 1 APPPATH\Views\menu\editar_menu.php(132): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "name" on array', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\menu\\editar_menu.php', 132)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\menu\\editar_menu.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('menu/editar_menu', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('menu/editar_menu')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Menu.php(48): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Menu->editar_menu('137')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Menu))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-25 13:15:14 --> ParseError: syntax error, unexpected token ";", expecting ")"
+[Method: GET, Route: menu/editar/137]
+in APPPATH\Views\menu\editar_menu.php on line 132.
+ 1 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('menu/editar_menu', null, true)
+ 3 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('menu/editar_menu')
+ 4 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 7 APPPATH\Controllers\Menu.php(48): view('dashboard', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Menu->editar_menu('137')
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Menu))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-25 13:15:46 --> ErrorException: Undefined array key 0
+[Method: GET, Route: menu/editar/137]
+in APPPATH\Views\menu\editar_menu.php on line 132.
+ 1 APPPATH\Views\menu\editar_menu.php(132): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 0', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\menu\\editar_menu.php', 132)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\menu\\editar_menu.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('menu/editar_menu', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('menu/editar_menu')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Menu.php(48): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Menu->editar_menu('137')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Menu))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-25 13:16:17 --> ErrorException: Undefined array key 0
+[Method: GET, Route: menu/editar/137]
+in APPPATH\Views\menu\editar_menu.php on line 132.
+ 1 APPPATH\Views\menu\editar_menu.php(132): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 0', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\menu\\editar_menu.php', 132)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\menu\\editar_menu.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('menu/editar_menu', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('menu/editar_menu')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Menu.php(48): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Menu->editar_menu('137')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Menu))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-25 13:33:27 --> ArgumentCountError: Too few arguments to function App\Controllers\Menu::actualizar(), 0 passed in C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php on line 951 and exactly 1 expected
+[Method: POST, Route: menu/actualizar]
+in APPPATH\Controllers\Menu.php on line 122.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Menu->actualizar()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Menu))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-25 13:51:48 --> USERNAME RECIBIDO: 14188451
+ERROR - 2026-05-25 13:51:48 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 13:51:48 --> USUARIO BD: Array
+(
+    [id] => 45
+    [login] => 14188451
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 22
+)
+
+ERROR - 2026-05-25 13:51:48 --> LOGIN BD: 14188451
+ERROR - 2026-05-25 13:51:48 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 13:51:48 --> LOGIN EXITOSO
+ERROR - 2026-05-25 13:52:07 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-25 13:52:07 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 13:52:07 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-25 13:52:07 --> LOGIN BD: master
+ERROR - 2026-05-25 13:52:07 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 13:52:07 --> LOGIN EXITOSO
+ERROR - 2026-05-25 14:58:41 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-25 14:58:41 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 14:58:41 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-25 14:58:41 --> LOGIN BD: master
+ERROR - 2026-05-25 14:58:41 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 14:58:41 --> LOGIN EXITOSO
+CRITICAL - 2026-05-25 15:24:53 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "menu/nuevo_perfil.php"
+[Method: GET, Route: perfil/nuevo_perfil]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('menu/nuevo_perfil.php')
+ 2 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('menu/nuevo_perfil', null, true)
+ 3 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('menu/nuevo_perfil')
+ 4 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 7 APPPATH\Controllers\Perfil.php(32): view('dashboard', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Perfil->nuevo()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Perfil))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-25 16:08:16 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: perfil/editar/41]
+in APPPATH\Views\perfil\editar_perfil.php on line 121.
+ 1 APPPATH\Views\perfil\editar_perfil.php(121): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\perfil\\editar_perfil.php', 121)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\perfil\\editar_perfil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('perfil/editar_perfil', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('perfil/editar_perfil')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Perfil.php(59): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Perfil->editar_perfil('41')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Perfil))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-25 16:08:46 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: perfil/editar/41]
+in APPPATH\Views\perfil\editar_perfil.php on line 121.
+ 1 APPPATH\Views\perfil\editar_perfil.php(121): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\perfil\\editar_perfil.php', 121)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\perfil\\editar_perfil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('perfil/editar_perfil', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('perfil/editar_perfil')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Perfil.php(59): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Perfil->editar_perfil('41')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Perfil))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-25 16:12:07 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: perfil/editar/41]
+in APPPATH\Views\perfil\editar_perfil.php on line 121.
+ 1 APPPATH\Views\perfil\editar_perfil.php(121): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\perfil\\editar_perfil.php', 121)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\perfil\\editar_perfil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('perfil/editar_perfil', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('perfil/editar_perfil')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Perfil.php(59): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Perfil->editar_perfil('41')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Perfil))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-25 18:54:34 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-25 18:54:34 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 18:54:34 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-25 18:54:34 --> LOGIN BD: master
+ERROR - 2026-05-25 18:54:34 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 18:54:34 --> LOGIN EXITOSO
+CRITICAL - 2026-05-25 19:36:27 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: usuario/nuevo_usuario]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Usuario.php(34): CodeIgniter\Model->__call('listaPerfiles', [])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->nuevo_usuario()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-25 19:37:41 --> ErrorException: Undefined variable $menus_padres
+[Method: GET, Route: usuario/nuevo_usuario]
+in APPPATH\Views\usuario\nuevo.php on line 175.
+ 1 APPPATH\Views\usuario\nuevo.php(175): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $menus_padres', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\usuario\\nuevo.php', 175)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\usuario\\nuevo.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('usuario/nuevo', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('usuario/nuevo')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Usuario.php(36): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->nuevo_usuario()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-25 20:33:54 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-25 20:33:54 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 20:33:54 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-25 20:33:54 --> LOGIN BD: master
+ERROR - 2026-05-25 20:33:54 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-25 20:33:54 --> LOGIN EXITOSO
+CRITICAL - 2026-05-25 21:38:48 --> CodeIgniter\Exceptions\CriticalError: The required PHP extension "sqlsrv" is not loaded. Install and enable it to use "SQLSRV" driver.
+[Method: POST, Route: usuario/buscar_usuario]
+in SYSTEMPATH\Database\Database.php on line 186.
+ 1 SYSTEMPATH\Database\Database.php(59): CodeIgniter\Database\Database->checkDbExtension('SQLSRV')
+ 2 SYSTEMPATH\Database\Config.php(82): CodeIgniter\Database\Database->load([...], 'flex')
+ 3 APPPATH\Models\UsuarioModel.php(58): CodeIgniter\Database\Config::connect('flex')
+ 4 APPPATH\Controllers\Usuario.php(37): App\Models\UsuarioModel->allFilteredflexline('EMPLEADO', '5749783')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->nuevo_usuario()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-25 21:40:45 --> CodeIgniter\Exceptions\CriticalError: The required PHP extension "sqlsrv" is not loaded. Install and enable it to use "SQLSRV" driver.
+[Method: POST, Route: usuario/buscar_usuario]
+in SYSTEMPATH\Database\Database.php on line 186.
+ 1 SYSTEMPATH\Database\Database.php(59): CodeIgniter\Database\Database->checkDbExtension('SQLSRV')
+ 2 SYSTEMPATH\Database\Config.php(82): CodeIgniter\Database\Database->load([...], 'flex')
+ 3 APPPATH\Models\UsuarioModel.php(58): CodeIgniter\Database\Config::connect('flex')
+ 4 APPPATH\Controllers\Usuario.php(37): App\Models\UsuarioModel->allFilteredflexline('EMPLEADO', '5749783')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->nuevo_usuario()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-25 21:41:57 --> CodeIgniter\Exceptions\CriticalError: The required PHP extension "sqlsrv" is not loaded. Install and enable it to use "SQLSRV" driver.
+[Method: POST, Route: usuario/buscar_usuario]
+in SYSTEMPATH\Database\Database.php on line 186.
+ 1 SYSTEMPATH\Database\Database.php(59): CodeIgniter\Database\Database->checkDbExtension('SQLSRV')
+ 2 SYSTEMPATH\Database\Config.php(82): CodeIgniter\Database\Database->load([...], 'flex')
+ 3 APPPATH\Models\UsuarioModel.php(58): CodeIgniter\Database\Config::connect('flex')
+ 4 APPPATH\Controllers\Usuario.php(37): App\Models\UsuarioModel->allFilteredflexline('EMPLEADO', '5749783')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Usuario->nuevo_usuario()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Usuario))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

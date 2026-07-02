@@ -1,0 +1,38 @@
+ERROR - 2026-06-18 13:03:21 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-18 13:03:21 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-18 13:03:21 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-18 13:03:21 --> LOGIN BD: master
+ERROR - 2026-06-18 13:03:21 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-18 13:03:21 --> LOGIN EXITOSO
+ERROR - 2026-06-18 19:31:54 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-18 19:31:54 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-18 19:31:54 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-18 19:31:54 --> LOGIN BD: master
+ERROR - 2026-06-18 19:31:54 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-18 19:31:54 --> LOGIN EXITOSO
+CRITICAL - 2026-06-18 20:24:41 --> ErrorException: Array to string conversion
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 969.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(969): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 969)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(862): App\Controllers\Procesador_cartolas->limpiar_cabecera_xlsx([...])
+ 3 APPPATH\Controllers\Procesador_cartolas.php(494): App\Controllers\Procesador_cartolas->ProcesarXlxs('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/santander/xlsx/1781814281_1781039465_Copia de CartolaHistCtaCte-000901512013-0088-20260508.xlsx', '3', '3', 'xlsx', '4')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

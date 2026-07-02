@@ -1,0 +1,13 @@
+ERROR - 2026-06-12 13:50:10 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-12 13:50:10 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-12 13:50:10 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-12 13:50:10 --> LOGIN BD: master
+ERROR - 2026-06-12 13:50:10 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-12 13:50:10 --> LOGIN EXITOSO

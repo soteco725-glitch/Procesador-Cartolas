@@ -1,0 +1,246 @@
+CRITICAL - 2026-07-01 15:02:13 --> ErrorException: Trying to access array offset on value of type null
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 546.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(546): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 546)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 15:18:16 --> ErrorException: Array to string conversion
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 546.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(546): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 546)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 15:43:12 --> ErrorException: Undefined variable $texto
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 561.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(561): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $texto', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 561)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(545): App\Controllers\Procesador_cartolas->testOCR()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 15:50:31 --> ErrorException: Undefined variable $text
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 593.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(593): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $text', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 593)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(562): App\Controllers\Procesador_cartolas->parseMovimientos('GHanco de Chile
+INNA TT stage ee ewes
+00160034190120260430 CUENTA CORRIENTE
+LINEA DE CREDITO
+SR(A)(ES) APROBADO : 50.000.000
+SOCIEDAD DE TRANSPORTES CHARRIOT LIMITADA UTILIZADO : 0
+Avenida Marathon 2595 DISPONIBLE : 50.000.000
+Macul VENCIMIENTO : INDEFINIDA
+Santiago
+EJECUTIVO DE CUENTA: Jesus Enrique Alvarado Del Can N° DE CUENTA =: 1600341901 MONEDA - PESOS
+SUCURSAL > OFICINA CENTRAL (SB) CARTOLA N° : 4 N°DE PAGINA: 1DE1
+TELEFONO 5624681094 DESDE : 31/03/2026 HASTA : 30/04/2026
+FECHA DETALLE DE TRANSACCION SUCURSAL N° DOCTO | MONTO CHEQUES | MONTO DEPOSITOS SALDO
+DIA/MES O CARGOS O ABONOS
+31/03 SALDO INICIAL 9.128.236
+02/04 IMPUESTO LINEA DE CREDITO OF. NUNOA 2.367
+02/04 INTERESES LINEA DE CREDITO OF. NUNOA 14.939
+02/04 Pago Proveedores Leasing LEASING 2.824 9.113.754
+06/04 Pago Cuota Leasing:Cuota 18 de 38 LEASING 12.116.584
+Cuota:Pago Cuota Leasing 10004280
+06/04 TRANSFERENCIA DESDE LINEA DE CREDI OF. NUNOA 3.002.830 0
+09/04 AMORTIZACION A LINEA DE CREDITO OF. NUNOA 3.002.830
+09/04 TRASPASO DE:SOC DE TRANSPORTE CHAR INTERNET 5.500.000
+09/04 TRASPASO DE:SOC DE TRANSPORTE CHAR INTERNET 7.000.000 9.497.170
+13/04 Pago Cuota Leasing:Cuota 4 de 7 LEASING 47.475
+Cuota:Pago Cuota Leasing 10016874
+13/04 TRASPASO DE:SOC DE TRANSPORTE CHAR INTERNET 100.000 9.549.695
+14/04 TRASPASO DE:SOC DE TRANSPORTE CHAR INTERNET 5.500.000
+14/04 TRASPASO DE:SOC DE TRANSPORTE CHAR INTERNET 7.000.000 22.049.695
+15/04 Pago Cuota Leasing:Cuota 6 de 6 LEASING 47.506
+Cuota:Pago Cuota Leasing 10015897
+15/04 Pago Cuota Leasing:Cuota 6 de 24 LEASING 12.008.645 9.993.544
+Cuota:Pago Cuota Leasing 10015906
+27/04 Pago Cuota Leasing:Cuota 34 de 36 LEASING 47.696 9.945.848
+Cuota:Pago Cuota Leasing 9993315
+29/04 TRASPASO DE:SOC DE TRANSPORTE CHAR INTERNET 100.000 10.045.848
+30/04 Pago Gasto Leasing:Prima seguro cl LEASING 52.454
+Pago Gasto Leasing 10015897
+30/04 SALDO FINAL 9.993.394
+RETENCION A 1 DIA RETENCION A MAS DE 1 DIA SALDO DISPONIBLE A LA FECHA
+0 0 9.993.394
+DEPOSITOS CHEQUES OTROS ABONOS OTROS CARGOS GIROS CAJERO AUTOMATICO IMPUESTOS
+0 0 28.205.654 27.338.129 0 2.367
+BANCO DE CHILE LE OFRECE LA MAS COMPLETA GAMA DE SOLUCIONES FINANCIERAS
+EN COMPRA Y VENTAS DE DIVISAS Y COBERTURA DE TASAS Y MONEDAS,
+QUE LE PERMITIRAN MINIMIZAR EL RIESGO DE VOLATILIDAD DE LOS MERCADOS.
+INFORMESE CON SU EJECUTIVO DE CUENTA.
+Informese sobre la garantia estatal de los depdositos en su banco o en www.cmfchile.cl
+')
+ 3 APPPATH\Controllers\Procesador_cartolas.php(545): App\Controllers\Procesador_cartolas->testOCR()
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 15:50:55 --> ErrorException: Undefined array key "valores"
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 579.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(579): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "valores"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 579)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(545): App\Controllers\Procesador_cartolas->testOCR()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 19:47:24 --> Error: Call to undefined method App\Controllers\Procesador_cartolas::ProcesarPdfOCR()
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 544.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 19:49:35 --> ErrorException: Undefined property: App\Controllers\Procesador_cartolas::$poppler
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 714.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(714): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Procesador_cartolas::$poppler', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 714)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(704): App\Controllers\Procesador_cartolas->obtenerColumnas('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782935375_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf')
+ 3 APPPATH\Controllers\Procesador_cartolas.php(544): App\Controllers\Procesador_cartolas->ProcesarPdf('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782935375_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf', '5', '1', 'pdf')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 19:58:27 --> ErrorException: Array to string conversion
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 751.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(751): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 751)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(708): App\Controllers\Procesador_cartolas->obtenerColumnas([...])
+ 3 APPPATH\Controllers\Procesador_cartolas.php(544): App\Controllers\Procesador_cartolas->ProcesarPdf('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782935907_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf', '5', '1', 'pdf')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 20:04:59 --> Error: Class "App\Libraries\PdfParser" not found
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 558.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(545): App\Controllers\Procesador_cartolas->testPdf('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782936299_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf')
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 20:05:52 --> Error: Class "App\Libraries\PdfParser" not found
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 558.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(545): App\Controllers\Procesador_cartolas->testPdf('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782936352_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf')
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 20:06:00 --> Error: Class "App\Libraries\PdfParser" not found
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 558.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(545): App\Controllers\Procesador_cartolas->testPdf('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782936360_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf')
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 20:06:27 --> ErrorException: Undefined variable $rutaArchivo
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 559.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(559): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $rutaArchivo', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 559)
+ 2 APPPATH\Controllers\Procesador_cartolas.php(545): App\Controllers\Procesador_cartolas->testPdf('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782936387_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 20:16:09 --> Error: Call to undefined function App\Controllers\storage_path()
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 562.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(545): App\Controllers\Procesador_cartolas->testPdf('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782936969_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf')
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 20:22:13 --> Error: Call to undefined method App\Controllers\Procesador_cartolas::testPdf()
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 545.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 20:45:33 --> Error: Call to undefined method App\Controllers\Procesador_cartolas::obtenerMovimientosFormateados()
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 560.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(545): App\Controllers\Procesador_cartolas->testPdf('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782938733_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf')
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 20:46:08 --> Error: Call to undefined function App\Controllers\storage_path()
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 829.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(653): App\Controllers\Procesador_cartolas->guardarMovimientos([...])
+ 2 APPPATH\Controllers\Procesador_cartolas.php(863): App\Controllers\Procesador_cartolas->testPdfConColumnas('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782938768_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf')
+ 3 APPPATH\Controllers\Procesador_cartolas.php(560): App\Controllers\Procesador_cartolas->obtenerMovimientosFormateados('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782938768_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf')
+ 4 APPPATH\Controllers\Procesador_cartolas.php(545): App\Controllers\Procesador_cartolas->testPdf('C:\\xampp\\htdocs\\codeigniter4\\writable\\uploads/bancos/chile/pdf/1782938768_Chile_CartolaEmitida_001600341901_Abril2026_05_04_09_10.pdf')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 21:11:48 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 1050.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Procesador_cartolas')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Procesador_cartolas')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Procesador_cartolas')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('procesador_cartolas/importar_cartola')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-01 21:12:53 --> ParseError: syntax error, unexpected token "public", expecting end of file
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 1325.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Procesador_cartolas')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Procesador_cartolas')
+ 4 SYSTEMPATH\Router\Router.php(792): class_exists('\\App\\Controllers\\Procesador_cartolas')
+ 5 SYSTEMPATH\Router\Router.php(230): CodeIgniter\Router\Router->processRouteAttributes()
+ 6 SYSTEMPATH\CodeIgniter.php(829): CodeIgniter\Router\Router->handle('procesador_cartolas/importar_cartola')
+ 7 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

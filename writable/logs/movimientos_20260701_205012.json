@@ -1,0 +1,135 @@
+[
+    {
+        "FECHA": "31\/03",
+        "DETALLE": "SALDO INICIAL",
+        "SUCURSAL": "",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "02\/04",
+        "DETALLE": "IMPUESTO LINEA DE CREDITO",
+        "SUCURSAL": "REDITO",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "02\/04",
+        "DETALLE": "INTERESES LINEA DE CREDITO",
+        "SUCURSAL": "CREDITO",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "02\/04",
+        "DETALLE": "Pago Proveedores Leasing",
+        "SUCURSAL": "asing",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "06\/04",
+        "DETALLE": "Pago Cuota Leasing:Cuota 18",
+        "SUCURSAL": "Cuota 18 de",
+        "N_DOCTO": "38",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "06\/04",
+        "DETALLE": "TRANSFERENCIA DESDE LINEA D",
+        "SUCURSAL": "LINEA DE CR",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "09\/04",
+        "DETALLE": "AMORTIZACION A LINEA DE CRE",
+        "SUCURSAL": "A DE CREDITO",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "09\/04",
+        "DETALLE": "TRASPASO DE:SOC DE TRANSPOR",
+        "SUCURSAL": "TRANSPORTE C",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "09\/04",
+        "DETALLE": "TRASPASO DE:SOC DE TRANSPOR",
+        "SUCURSAL": "TRANSPORTE C",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "13\/04",
+        "DETALLE": "Pago Cuota Leasing:Cuota 4",
+        "SUCURSAL": "Cuota 4 de 7",
+        "N_DOCTO": "7",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "13\/04",
+        "DETALLE": "TRASPASO DE:SOC DE TRANSPOR",
+        "SUCURSAL": "TRANSPORTE C",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "14\/04",
+        "DETALLE": "TRASPASO DE:SOC DE TRANSPOR",
+        "SUCURSAL": "TRANSPORTE C",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "14\/04",
+        "DETALLE": "TRASPASO DE:SOC DE TRANSPOR",
+        "SUCURSAL": "TRANSPORTE C",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "15\/04",
+        "DETALLE": "Pago Cuota Leasing:Cuota 6",
+        "SUCURSAL": "Cuota 6 de 6",
+        "N_DOCTO": "6",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "15\/04",
+        "DETALLE": "Pago Cuota Leasing:Cuota 6",
+        "SUCURSAL": "Cuota 6 de 2",
+        "N_DOCTO": "24",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "27\/04",
+        "DETALLE": "Pago Cuota Leasing:Cuota 34",
+        "SUCURSAL": "Cuota 34 de",
+        "N_DOCTO": "36",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "29\/04",
+        "DETALLE": "TRASPASO DE:SOC DE TRANSPOR",
+        "SUCURSAL": "TRANSPORTE C",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "30\/04",
+        "DETALLE": "Pago Gasto Leasing:Prima se",
+        "SUCURSAL": "Prima seguro",
+        "N_DOCTO": "",
+        "SALDO": ""
+    },
+    {
+        "FECHA": "30\/04",
+        "DETALLE": "SALDO FINAL",
+        "SUCURSAL": "",
+        "N_DOCTO": "",
+        "SALDO": ""
+    }
+]

@@ -1,0 +1,160 @@
+ERROR - 2026-06-09 14:01:37 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-09 14:01:37 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-09 14:01:38 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-09 14:01:38 --> LOGIN BD: master
+ERROR - 2026-06-09 14:01:38 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-09 14:01:38 --> LOGIN EXITOSO
+CRITICAL - 2026-06-09 14:06:54 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: POST, Route: procesador_cartolas/accion_xlsx_banco_bice]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Procesador_cartolas.php(401): CodeIgniter\Model->__call('actualizar_cabecera_banco_bice_xlsx', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->accion_xlsx_banco_bice()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-09 16:40:53 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Procesador_cartolas/detalle_cartola_banco.php"
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco/8]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Procesador_cartolas/detalle_cartola_banco.php')
+ 2 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/detalle_cartola_banco', null, true)
+ 3 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/detalle_cartola_banco')
+ 4 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 7 APPPATH\Controllers\Procesador_cartolas.php(442): view('dashboard', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('8')
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-09 16:41:30 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Procesador_cartolas/detalle_cartola_banco.php"
+[Method: GET, Route: Procesador_cartolas/detalle_xlsx_banco/9]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Procesador_cartolas/detalle_cartola_banco.php')
+ 2 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/detalle_cartola_banco', null, true)
+ 3 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/detalle_cartola_banco')
+ 4 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 5 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 7 APPPATH\Controllers\Procesador_cartolas.php(442): view('dashboard', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->detalle_xlsx_banco('9')
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-09 19:56:44 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-09 19:56:44 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-09 19:56:44 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-09 19:56:44 --> LOGIN BD: master
+ERROR - 2026-06-09 19:56:44 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-09 19:56:44 --> LOGIN EXITOSO
+CRITICAL - 2026-06-09 20:56:58 --> TypeError: number_format(): Argument #1 ($num) must be of type float, string given
+[Method: GET, Route: Previsualizar_importancion_xlsx_bice/mostrar_cartola_procesada/14]
+in APPPATH\Views\Procesador_cartolas\previsualizar_banco.php on line 219.
+ 1 APPPATH\Views\Procesador_cartolas\previsualizar_banco.php(219): number_format('A', 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\previsualizar_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/previsualizar_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/previsualizar_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(143): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->previsualizar_cartola_xlsx_banco_bice('14')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-09 20:58:04 --> TypeError: number_format(): Argument #1 ($num) must be of type float, string given
+[Method: GET, Route: Previsualizar_importancion_xlsx_bice/mostrar_cartola_procesada/14]
+in APPPATH\Views\Procesador_cartolas\previsualizar_banco.php on line 219.
+ 1 APPPATH\Views\Procesador_cartolas\previsualizar_banco.php(219): number_format('A', 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\previsualizar_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/previsualizar_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/previsualizar_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(143): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->previsualizar_cartola_xlsx_banco_bice('14')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-09 20:58:07 --> TypeError: number_format(): Argument #1 ($num) must be of type float, string given
+[Method: GET, Route: Previsualizar_importancion_xlsx_bice/mostrar_cartola_procesada/14]
+in APPPATH\Views\Procesador_cartolas\previsualizar_banco.php on line 219.
+ 1 APPPATH\Views\Procesador_cartolas\previsualizar_banco.php(219): number_format('A', 0, ',', '.')
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\previsualizar_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/previsualizar_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/previsualizar_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(143): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->previsualizar_cartola_xlsx_banco_bice('14')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-09 21:20:19 --> ErrorException: Undefined array key "num_cartola"
+[Method: GET, Route: Previsualizar_importancion_xlsx/mostrar_cartola_procesada/1]
+in APPPATH\Views\Procesador_cartolas\previsualizar_banco.php on line 155.
+ 1 APPPATH\Views\Procesador_cartolas\previsualizar_banco.php(155): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "num_cartola"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\previsualizar_banco.php', 155)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\previsualizar_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/previsualizar_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/previsualizar_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(143): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->previsualizar_cartola_xlsx_banco('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-09 21:20:40 --> ErrorException: Undefined array key "num_cartola"
+[Method: GET, Route: Previsualizar_importancion_xlsx/mostrar_cartola_procesada/1]
+in APPPATH\Views\Procesador_cartolas\previsualizar_banco.php on line 156.
+ 1 APPPATH\Views\Procesador_cartolas\previsualizar_banco.php(156): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "num_cartola"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\previsualizar_banco.php', 156)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\previsualizar_banco.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/previsualizar_banco', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/previsualizar_banco')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(143): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->previsualizar_cartola_xlsx_banco('1')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

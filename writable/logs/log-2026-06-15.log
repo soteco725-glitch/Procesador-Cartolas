@@ -1,0 +1,185 @@
+ERROR - 2026-06-15 18:20:50 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-15 18:20:50 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-15 18:20:50 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-15 18:20:50 --> LOGIN BD: master
+ERROR - 2026-06-15 18:20:50 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-15 18:20:50 --> LOGIN EXITOSO
+ERROR - 2026-06-15 18:48:28 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-15 18:48:28 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-15 18:48:28 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-15 18:48:28 --> LOGIN BD: master
+ERROR - 2026-06-15 18:48:28 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-15 18:48:28 --> LOGIN EXITOSO
+ERROR - 2026-06-15 20:47:06 --> Table 'sistema.flexline_cabecera' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `flexline_cabecera` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', \'202605\', \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `flexline_cabecera` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', \'202605\', \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `flexline_cabecera` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', \'202605\', \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `flexline_cabecera` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (:empresa:, :fecha_inicio:, :cuenta:, :cartola:, :fecha_final:, :saldo_inicio:, :saldo_final:, :estado:, :fecha_modif:, :usuario_modif:, :id_seg_empresa:, :id_con_ctacon:, :id_seg_usuario:, :id_flexline:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(371): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(191): App\Models\ProcesadorCartolasModel->insert_cabecera_flexline([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('3')
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-15 20:47:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.flexline_cabecera' doesn't exist
+[Method: GET, Route: Procesador_cartolas/guardar_flexline/3]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `flexline_cabecera` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (:empresa:, :fecha_inicio:, :cuenta:, :cartola:, :fecha_final:, :saldo_inicio:, :saldo_final:, :estado:, :fecha_modif:, :usuario_modif:, :id_seg_empresa:, :id_con_ctacon:, :id_seg_usuario:, :id_flexline:)', [...], false)
+ 2 APPPATH\Models\ProcesadorCartolasModel.php(371): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Procesador_cartolas.php(191): App\Models\ProcesadorCartolasModel->insert_cabecera_flexline([...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('3')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-15 20:47:06 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.flexline_cabecera' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `flexline_cabecera` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', \'202605\', \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `flexline_cabecera` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', \'202605\', \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `flexline_cabecera` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (:empresa:, :fecha_inicio:, :cuenta:, :cartola:, :fecha_final:, :saldo_inicio:, :saldo_final:, :estado:, :fecha_modif:, :usuario_modif:, :id_seg_empresa:, :id_con_ctacon:, :id_seg_usuario:, :id_flexline:)', [...], false)
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(371): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(191): App\Models\ProcesadorCartolasModel->insert_cabecera_flexline([...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-15 20:47:06 --> [Caused by] mysqli_sql_exception: Table 'sistema.flexline_cabecera' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `flexline_cabecera` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', \'202605\', \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `flexline_cabecera` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', \'202605\', \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `flexline_cabecera` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (\'104\', \'2026-03-31\', \'05004799\', \'202605\', \'2026-04-30\', \'26772\', \'31757\', \'S\', NULL, NULL, NULL, NULL, NULL, NULL)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `flexline_cabecera` (`empresa`, `fecha_inicio`, `cuenta`, `cartola`, `fecha_final`, `saldo_inicio`, `saldo_final`, `estado`, `fecha_modif`, `usuario_modif`, `id_seg_empresa`, `id_con_ctacon`, `id_seg_usuario`, `id_flexline`) VALUES (:empresa:, :fecha_inicio:, :cuenta:, :cartola:, :fecha_final:, :saldo_inicio:, :saldo_final:, :estado:, :fecha_modif:, :usuario_modif:, :id_seg_empresa:, :id_con_ctacon:, :id_seg_usuario:, :id_flexline:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(371): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(191): App\Models\ProcesadorCartolasModel->insert_cabecera_flexline([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('3')
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-15 21:15:58 --> Unknown column 'idCON_MOVCAR' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `id_con_ctacon`, `idCON_ENCCAR`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 4)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `id_con_ctacon`, `idCON_ENCCAR`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 4)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `id_con_ctacon`, `idCON_ENCCAR`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 4)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `id_con_ctacon`, `idCON_ENCCAR`) VALUES (:empresa:, :fecha:, :cuenta:, :cartola:, :secuencia:, :referencia:, :glosa:, :debe:, :haber:, :calce_banco:, :tipo_documento:, :calce_fecha:, :idCON_MOVCAR:, :id_seg_empresa:, :id_con_ctacon:, :idCON_ENCCAR:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(384): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(250): App\Models\ProcesadorCartolasModel->insert_movimiento_flexline([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('3')
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-15 21:15:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'idCON_MOVCAR' in 'field list'
+[Method: GET, Route: Procesador_cartolas/guardar_flexline/3]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `id_con_ctacon`, `idCON_ENCCAR`) VALUES (:empresa:, :fecha:, :cuenta:, :cartola:, :secuencia:, :referencia:, :glosa:, :debe:, :haber:, :calce_banco:, :tipo_documento:, :calce_fecha:, :idCON_MOVCAR:, :id_seg_empresa:, :id_con_ctacon:, :idCON_ENCCAR:)', [...], false)
+ 2 APPPATH\Models\ProcesadorCartolasModel.php(384): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Procesador_cartolas.php(250): App\Models\ProcesadorCartolasModel->insert_movimiento_flexline([...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('3')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-15 21:15:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'idCON_MOVCAR' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `id_con_ctacon`, `idCON_ENCCAR`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 4)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `id_con_ctacon`, `idCON_ENCCAR`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 4)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `id_con_ctacon`, `idCON_ENCCAR`) VALUES (:empresa:, :fecha:, :cuenta:, :cartola:, :secuencia:, :referencia:, :glosa:, :debe:, :haber:, :calce_banco:, :tipo_documento:, :calce_fecha:, :idCON_MOVCAR:, :id_seg_empresa:, :id_con_ctacon:, :idCON_ENCCAR:)', [...], false)
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(384): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(250): App\Models\ProcesadorCartolasModel->insert_movimiento_flexline([...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-15 21:15:58 --> [Caused by] mysqli_sql_exception: Unknown column 'idCON_MOVCAR' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `id_con_ctacon`, `idCON_ENCCAR`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 4)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `id_con_ctacon`, `idCON_ENCCAR`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 4)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `id_con_ctacon`, `idCON_ENCCAR`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 4)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `id_con_ctacon`, `idCON_ENCCAR`) VALUES (:empresa:, :fecha:, :cuenta:, :cartola:, :secuencia:, :referencia:, :glosa:, :debe:, :haber:, :calce_banco:, :tipo_documento:, :calce_fecha:, :idCON_MOVCAR:, :id_seg_empresa:, :id_con_ctacon:, :idCON_ENCCAR:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(384): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(250): App\Models\ProcesadorCartolasModel->insert_movimiento_flexline([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('3')
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-15 21:17:46 --> Unknown column 'idCON_MOVCAR' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `idcon_ctacon`, `idcon_enccar`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 5)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `idcon_ctacon`, `idcon_enccar`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 5)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `idcon_ctacon`, `idcon_enccar`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 5)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `idcon_ctacon`, `idcon_enccar`) VALUES (:empresa:, :fecha:, :cuenta:, :cartola:, :secuencia:, :referencia:, :glosa:, :debe:, :haber:, :calce_banco:, :tipo_documento:, :calce_fecha:, :idCON_MOVCAR:, :id_seg_empresa:, :idcon_ctacon:, :idcon_enccar:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(384): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(250): App\Models\ProcesadorCartolasModel->insert_movimiento_flexline([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('3')
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-15 21:17:46 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'idCON_MOVCAR' in 'field list'
+[Method: GET, Route: Procesador_cartolas/guardar_flexline/3]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `idcon_ctacon`, `idcon_enccar`) VALUES (:empresa:, :fecha:, :cuenta:, :cartola:, :secuencia:, :referencia:, :glosa:, :debe:, :haber:, :calce_banco:, :tipo_documento:, :calce_fecha:, :idCON_MOVCAR:, :id_seg_empresa:, :idcon_ctacon:, :idcon_enccar:)', [...], false)
+ 2 APPPATH\Models\ProcesadorCartolasModel.php(384): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Procesador_cartolas.php(250): App\Models\ProcesadorCartolasModel->insert_movimiento_flexline([...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('3')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-15 21:17:46 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'idCON_MOVCAR' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `idcon_ctacon`, `idcon_enccar`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 5)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `idcon_ctacon`, `idcon_enccar`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 5)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `idcon_ctacon`, `idcon_enccar`) VALUES (:empresa:, :fecha:, :cuenta:, :cartola:, :secuencia:, :referencia:, :glosa:, :debe:, :haber:, :calce_banco:, :tipo_documento:, :calce_fecha:, :idCON_MOVCAR:, :id_seg_empresa:, :idcon_ctacon:, :idcon_enccar:)', [...], false)
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(384): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(250): App\Models\ProcesadorCartolasModel->insert_movimiento_flexline([...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-15 21:17:46 --> [Caused by] mysqli_sql_exception: Unknown column 'idCON_MOVCAR' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `idcon_ctacon`, `idcon_enccar`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 5)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `idcon_ctacon`, `idcon_enccar`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 5)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `idcon_ctacon`, `idcon_enccar`) VALUES (\'104\', \'31-03\', \'05004799\', \'202605\', \'1\', \'\', \'Saldo Inicial\', 0, 0, NULL, \'CARTOLA\', NULL, NULL, NULL, NULL, 5)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `con_movcar` (`empresa`, `fecha`, `cuenta`, `cartola`, `secuencia`, `referencia`, `glosa`, `debe`, `haber`, `calce_banco`, `tipo_documento`, `calce_fecha`, `idCON_MOVCAR`, `id_seg_empresa`, `idcon_ctacon`, `idcon_enccar`) VALUES (:empresa:, :fecha:, :cuenta:, :cartola:, :secuencia:, :referencia:, :glosa:, :debe:, :haber:, :calce_banco:, :tipo_documento:, :calce_fecha:, :idCON_MOVCAR:, :id_seg_empresa:, :idcon_ctacon:, :idcon_enccar:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(384): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(250): App\Models\ProcesadorCartolasModel->insert_movimiento_flexline([...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->guardar_flexline('3')
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,59 @@
+ERROR - 2026-05-28 13:11:59 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-28 13:11:59 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-28 13:11:59 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-28 13:11:59 --> LOGIN BD: master
+ERROR - 2026-05-28 13:11:59 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-28 13:11:59 --> LOGIN EXITOSO
+ERROR - 2026-05-28 16:07:07 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-28 16:07:07 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-28 16:07:07 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-28 16:07:07 --> LOGIN BD: master
+ERROR - 2026-05-28 16:07:07 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-28 16:07:07 --> LOGIN EXITOSO
+CRITICAL - 2026-05-28 16:21:12 --> ErrorException: Undefined variable $banco_id
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 137.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $banco_id', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 137)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-28 16:24:33 --> ErrorException: Undefined array key 0
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 138.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(138): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 0', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 138)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-28 20:23:09 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-28 20:23:09 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-28 20:23:09 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-28 20:23:09 --> LOGIN BD: master
+ERROR - 2026-05-28 20:23:09 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-28 20:23:09 --> LOGIN EXITOSO

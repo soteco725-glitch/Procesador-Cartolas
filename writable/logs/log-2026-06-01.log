@@ -1,0 +1,141 @@
+ERROR - 2026-06-01 14:05:26 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-01 14:05:26 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-01 14:05:26 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-01 14:05:26 --> LOGIN BD: master
+ERROR - 2026-06-01 14:05:26 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-01 14:05:26 --> LOGIN EXITOSO
+ERROR - 2026-06-01 17:22:27 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-01 17:22:27 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-01 17:22:27 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-01 17:22:27 --> LOGIN BD: master
+ERROR - 2026-06-01 17:22:27 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-01 17:22:27 --> LOGIN EXITOSO
+ERROR - 2026-06-01 17:24:17 --> Unknown column 'id_cartola_temp' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `cartola_movimiento_temp_banco_bice` (`id_cartola_temp`, `fecha`, `documento`, `descripcion`, `cargo`, `abono`, `saldo`) VALUES (1, \'31-03\', \'\', \'Saldo Inicial\', 0, 0, 26772)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cartola_movimiento_temp_banco_bice` (`id_cartola_temp`, `fecha`, `documento`, `descripcion`, `cargo`, `abono`, `saldo`) VALUES (1, \'31-03\', \'\', \'Saldo Inicial\', 0, 0, 26772)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cartola_movimiento_temp_banco_bice` (`id_cartola_temp`, `fecha`, `documento`, `descripcion`, `cargo`, `abono`, `saldo`) VALUES (1, \'31-03\', \'\', \'Saldo Inicial\', 0, 0, 26772)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cartola_movimiento_temp_banco_bice` (`id_cartola_temp`, `fecha`, `documento`, `descripcion`, `cargo`, `abono`, `saldo`) VALUES (:id_cartola_temp:, :fecha:, :documento:, :descripcion:, :cargo:, :abono:, :saldo:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(76): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(223): App\Models\ProcesadorCartolasModel->insertar_movimiento_bice(1, [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 17:24:17 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_cartola_temp' in 'field list'
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cartola_movimiento_temp_banco_bice` (`id_cartola_temp`, `fecha`, `documento`, `descripcion`, `cargo`, `abono`, `saldo`) VALUES (:id_cartola_temp:, :fecha:, :documento:, :descripcion:, :cargo:, :abono:, :saldo:)', [...], false)
+ 2 APPPATH\Models\ProcesadorCartolasModel.php(76): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Procesador_cartolas.php(223): App\Models\ProcesadorCartolasModel->insertar_movimiento_bice(1, [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 17:24:17 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'id_cartola_temp' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cartola_movimiento_temp_banco_bice` (`id_cartola_temp`, `fecha`, `documento`, `descripcion`, `cargo`, `abono`, `saldo`) VALUES (1, \'31-03\', \'\', \'Saldo Inicial\', 0, 0, 26772)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cartola_movimiento_temp_banco_bice` (`id_cartola_temp`, `fecha`, `documento`, `descripcion`, `cargo`, `abono`, `saldo`) VALUES (1, \'31-03\', \'\', \'Saldo Inicial\', 0, 0, 26772)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cartola_movimiento_temp_banco_bice` (`id_cartola_temp`, `fecha`, `documento`, `descripcion`, `cargo`, `abono`, `saldo`) VALUES (:id_cartola_temp:, :fecha:, :documento:, :descripcion:, :cargo:, :abono:, :saldo:)', [...], false)
+ 4 APPPATH\Models\ProcesadorCartolasModel.php(76): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Procesador_cartolas.php(223): App\Models\ProcesadorCartolasModel->insertar_movimiento_bice(1, [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 17:24:17 --> [Caused by] mysqli_sql_exception: Unknown column 'id_cartola_temp' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('INSERT INTO `cartola_movimiento_temp_banco_bice` (`id_cartola_temp`, `fecha`, `documento`, `descripcion`, `cargo`, `abono`, `saldo`) VALUES (1, \'31-03\', \'\', \'Saldo Inicial\', 0, 0, 26772)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `cartola_movimiento_temp_banco_bice` (`id_cartola_temp`, `fecha`, `documento`, `descripcion`, `cargo`, `abono`, `saldo`) VALUES (1, \'31-03\', \'\', \'Saldo Inicial\', 0, 0, 26772)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `cartola_movimiento_temp_banco_bice` (`id_cartola_temp`, `fecha`, `documento`, `descripcion`, `cargo`, `abono`, `saldo`) VALUES (1, \'31-03\', \'\', \'Saldo Inicial\', 0, 0, 26772)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `cartola_movimiento_temp_banco_bice` (`id_cartola_temp`, `fecha`, `documento`, `descripcion`, `cargo`, `abono`, `saldo`) VALUES (:id_cartola_temp:, :fecha:, :documento:, :descripcion:, :cargo:, :abono:, :saldo:)', [...], false)
+ 5 APPPATH\Models\ProcesadorCartolasModel.php(76): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Procesador_cartolas.php(223): App\Models\ProcesadorCartolasModel->insertar_movimiento_bice(1, [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-06-01 19:56:04 --> USERNAME RECIBIDO: master
+ERROR - 2026-06-01 19:56:04 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-01 19:56:04 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-06-01 19:56:04 --> LOGIN BD: master
+ERROR - 2026-06-01 19:56:04 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-06-01 19:56:04 --> LOGIN EXITOSO
+CRITICAL - 2026-06-01 19:56:46 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: Previsualizar_importancion_xlsx_bice/mostrar_cartola_procesada/3]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Procesador_cartolas.php(85): CodeIgniter\Model->__call('leer_cabecera_cartola_banco_bice', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->previsualizar_cartola_xlsx_banco_bice('3')
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 20:00:46 --> ErrorException: Undefined array key "cliente"
+[Method: GET, Route: Previsualizar_importancion_xlsx_bice/mostrar_cartola_procesada/4]
+in APPPATH\Views\Procesador_cartolas\previsualizar_banco_bice.php on line 98.
+ 1 APPPATH\Views\Procesador_cartolas\previsualizar_banco_bice.php(98): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cliente"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\previsualizar_banco_bice.php', 98)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\Procesador_cartolas\\previsualizar_banco_bice.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(489): CodeIgniter\View\View->render('Procesador_cartolas/previsualizar_banco_bice', null, true)
+ 5 APPPATH\Views\dashboard.php(12): CodeIgniter\View\View->include('Procesador_cartolas/previsualizar_banco_bice')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Procesador_cartolas.php(91): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->previsualizar_cartola_xlsx_banco_bice('4')
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 20:06:50 --> ErrorException: Undefined array key "desde"
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 204.
+ 1 APPPATH\Controllers\Procesador_cartolas.php(204): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "desde"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Controllers\\Procesador_cartolas.php', 204)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-06-01 20:10:27 --> Error: Call to undefined function App\Controllers\convertirFechaEspañolADate()
+[Method: POST, Route: procesador_cartolas/importar_cartola]
+in APPPATH\Controllers\Procesador_cartolas.php on line 204.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Procesador_cartolas->importar_cartola()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Procesador_cartolas))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,463 @@
+ERROR - 2026-05-18 20:28:16 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\xampp\htdocs\codeigniter4\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\codeigniter4\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\xampp\htdocs\codeigniter4\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\codeigniter4\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\codeigniter4\app\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('\r\n            S...', Array)
+#4 C:\xampp\htdocs\codeigniter4\app\Controllers\Login.php(24): App\Models\UsuarioModel->login('Master')
+#5 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(951): App\Controllers\Login->auth()
+#6 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#7 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\codeigniter4\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\xampp\htdocs\codeigniter4\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\codeigniter4\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\codeigniter4\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\codeigniter4\app\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('\r\n            S...', Array)
+#3 C:\xampp\htdocs\codeigniter4\app\Controllers\Login.php(24): App\Models\UsuarioModel->login('Master')
+#4 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(951): App\Controllers\Login->auth()
+#5 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#6 C:\xampp\htdocs\codeigniter4\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\codeigniter4\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+CRITICAL - 2026-05-18 20:28:16 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: POST, Route: login/auth]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = ?
+        ', [...])
+ 3 APPPATH\Controllers\Login.php(24): App\Models\UsuarioModel->login('Master')
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->auth()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-18 20:33:08 --> No database selected
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ')
+ 4 APPPATH\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = ?
+        ', [...])
+ 5 APPPATH\Controllers\Login.php(24): App\Models\UsuarioModel->login('Master')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->auth()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-18 20:33:08 --> CodeIgniter\Database\Exceptions\DatabaseException: No database selected
+[Method: POST, Route: login/auth]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = ?
+        ', [...])
+ 2 APPPATH\Controllers\Login.php(24): App\Models\UsuarioModel->login('Master')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->auth()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-18 20:33:08 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: No database selected
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ')
+ 3 APPPATH\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = ?
+        ', [...])
+ 4 APPPATH\Controllers\Login.php(24): App\Models\UsuarioModel->login('Master')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->auth()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-18 20:33:08 --> [Caused by] mysqli_sql_exception: No database selected
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ')
+ 4 APPPATH\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = ?
+        ', [...])
+ 5 APPPATH\Controllers\Login.php(24): App\Models\UsuarioModel->login('Master')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->auth()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-18 20:33:26 --> Table 'sistema.usuarios' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ')
+ 4 APPPATH\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = ?
+        ', [...])
+ 5 APPPATH\Controllers\Login.php(24): App\Models\UsuarioModel->login('Master')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->auth()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-18 20:33:26 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.usuarios' doesn't exist
+[Method: POST, Route: login/auth]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 APPPATH\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = ?
+        ', [...])
+ 2 APPPATH\Controllers\Login.php(24): App\Models\UsuarioModel->login('Master')
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->auth()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-18 20:33:26 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'sistema.usuarios' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ')
+ 3 APPPATH\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = ?
+        ', [...])
+ 4 APPPATH\Controllers\Login.php(24): App\Models\UsuarioModel->login('Master')
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->auth()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-18 20:33:26 --> [Caused by] mysqli_sql_exception: Table 'sistema.usuarios' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = \'Master\'
+        ')
+ 4 APPPATH\Models\UsuarioModel.php(13): CodeIgniter\Database\BaseConnection->query('
+            SELECT
+                id,
+                login,
+                password,
+                perfil_id
+            FROM
+                usuarios
+            WHERE
+                login = ?
+        ', [...])
+ 5 APPPATH\Controllers\Login.php(24): App\Models\UsuarioModel->login('Master')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->auth()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-05-18 20:49:14 --> USERNAME RECIBIDO: Master
+ERROR - 2026-05-18 20:49:14 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-18 20:49:14 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-18 20:49:14 --> LOGIN BD: master
+ERROR - 2026-05-18 20:49:14 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-18 20:49:14 --> LOGIN NO COINCIDE
+ERROR - 2026-05-18 20:50:34 --> USERNAME RECIBIDO: master
+ERROR - 2026-05-18 20:50:34 --> PASSWORD MD5: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-18 20:50:34 --> USUARIO BD: Array
+(
+    [id] => 1
+    [login] => master
+    [password] => d93696989006bf2aefc6645494aec13e
+    [perfil_id] => 1
+)
+
+ERROR - 2026-05-18 20:50:34 --> LOGIN BD: master
+ERROR - 2026-05-18 20:50:34 --> PASSWORD BD: d93696989006bf2aefc6645494aec13e
+ERROR - 2026-05-18 20:50:34 --> LOGIN EXITOSO
+CRITICAL - 2026-05-18 20:50:34 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 1125.
+ 1 SYSTEMPATH\Model.php(601): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(751): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Login.php(138): CodeIgniter\Model->__call('obtenerMenus', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->dashboard()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-18 20:55:33 --> ErrorException: Undefined array key "icono"
+[Method: GET, Route: dashboard]
+in APPPATH\Views\layout\sidebar.php on line 57.
+ 1 APPPATH\Views\layout\sidebar.php(57): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "icono"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\layout\\sidebar.php', 57)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\layout\\sidebar.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('layout/sidebar', [], true)
+ 5 APPPATH\Views\dashboard.php(3): view('layout/sidebar')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Login.php(151): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-05-18 20:58:31 --> ErrorException: Undefined array key "icono"
+[Method: GET, Route: dashboard]
+in APPPATH\Views\layout\sidebar.php on line 57.
+ 1 APPPATH\Views\layout\sidebar.php(57): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "icono"', 'C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\layout\\sidebar.php', 57)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\layout\\sidebar.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('layout/sidebar', [], true)
+ 5 APPPATH\Views\dashboard.php(3): view('layout/sidebar')
+ 6 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4\\app\\Views\\dashboard.php')
+ 7 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('dashboard', [], true)
+ 9 APPPATH\Controllers\Login.php(151): view('dashboard', [...])
+10 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Login->dashboard()
+11 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+12 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
